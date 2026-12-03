@@ -2,33 +2,40 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+subtitle: MSc by Research in Mathematics · Mathematical Physics
+selected_papers: false
+social: false
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a postgraduate researcher in **Mathematics at Swansea University**, working at the interface of mathematics and theoretical physics. My current research is concerned with noncommutative geometry and algebraic approaches to geometric and physical structures.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My academic interests have developed across mathematical physics, theoretical physics and computational modelling. Before my current research, I worked on quantum transport in fractal lattices and on relativistic fluid flows around compact objects, including magnetohydrodynamic effects in accretion systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I also enjoy teaching mathematics and mathematical physics, communicating science to wider audiences, and helping to build an active postgraduate research community.
+
+## Research interests
+
+- Noncommutative geometry and noncommutative differential calculus
+- Mathematical structures in theoretical and quantum physics
+- Algebraic flows, states and spectral properties of finite-dimensional models
+- Relativistic astrophysical flows and magnetohydrodynamics
+- Quantum transport and phase transitions in fractal systems
+
+## On this website
+
+- [Research]({{ '/research/' | relative_url }}) — research themes and selected projects.
+- [Publications]({{ '/publications/' | relative_url }}) — papers and preprints, listed from BibTeX.
+- [Teaching]({{ '/teaching/' | relative_url }}) — modules supported and teaching experience.
+- [Talks and conferences]({{ '/talks/' | relative_url }}) — presentations, posters and workshops.
+- [Thesis]({{ '/thesis/' | relative_url }}) — MSc by Research project and thesis PDF.
+- [Curriculum vitae]({{ '/cv/' | relative_url }}) — HTML summary and downloadable PDF.
+
+## Contact
+
+For academic enquiries, please contact me at [manab.mukherjee@swansea.ac.uk](mailto:manab.mukherjee@swansea.ac.uk). You can also reach me at [manabmukherjee1@gmail.com](mailto:manabmukherjee1@gmail.com).
+
+[GitHub repository](https://github.com/quirky-mathphysicist) · [Download my CV]({{ '/assets/pdf/Manab_Mukherjee_CV.pdf' | relative_url }})
