@@ -2,13 +2,24 @@
 layout: page
 title: Publications
 permalink: /publications/
-description: Journal papers, preprints and other research outputs.
+description: Research papers and preprints by Manab Mukherjee.
 nav: true
 nav_order: 2
 ---
 
-This page is connected to **Jekyll-Scholar**. Publication entries added to `_bibliography/papers.bib` will be listed here automatically.
+<div class="academic-page-intro">
+  <p class="academic-eyebrow">Research output</p>
+  <h1>Publications and preprints</h1>
+  <p class="academic-lede">A bibliography of papers, preprints and other research outputs. Entries are maintained in BibTeX so that titles, author lists, abstracts and links remain consistent.</p>
+</div>
 
-No individual paper citations or preprint identifiers were present in the CV supplied for this website, so I have deliberately not inserted invented or placeholder publications. Add each work using its real title, author list, publication status, DOI or arXiv identifier, and PDF link where distribution is permitted.
+<div class="academic-note">
+  <strong>Adding a paper</strong>
+  <p>Add a verified BibTeX record to <code>_bibliography/papers.bib</code>. You can include its DOI, arXiv identifier, abstract, and a PDF link for a version you are permitted to share. The list below updates automatically when the site rebuilds.</p>
+</div>
 
-{% bibliography %}
+<!-- The list is generated from _bibliography/papers.bib by Jekyll-Scholar. -->
+{% include bib_search.liquid %}
+<div class="publications academic-publication-list">
+  {% bibliography %}
+</div>

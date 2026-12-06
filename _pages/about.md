@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
-subtitle: MSc by Research in Mathematics · Mathematical Physics
+subtitle: Mathematics · Mathematical Physics · Theoretical Physics
 selected_papers: false
 social: false
 announcements:
@@ -11,31 +11,85 @@ latest_posts:
   enabled: false
 ---
 
-I am a postgraduate researcher in **Mathematics at Swansea University**, working at the interface of mathematics and theoretical physics. My current research is concerned with noncommutative geometry and algebraic approaches to geometric and physical structures.
+<section class="academic-hero">
+  <div class="academic-hero__topline">
+    <span class="academic-kicker">Research · Teaching · Scientific communication</span>
+    <span class="academic-location">Swansea University · Wales, UK</span>
+  </div>
+  <div class="academic-hero__grid">
+    <div class="academic-hero__main">
+      <p class="academic-eyebrow">Academic profile</p>
+      <h1>Manab <span>Mukherjee</span></h1>
+      <p class="academic-lede">Postgraduate researcher in mathematics, exploring structures at the meeting point of geometry and theoretical physics.</p>
+      <p class="academic-intro">My current work concerns noncommutative geometry and algebraic approaches to geometric and physical systems. My earlier research has taken me through quantum transport in fractal lattices and the modelling of relativistic flows around compact objects.</p>
+      <div class="academic-actions">
+        <a class="academic-button academic-button--primary" href="{{ '/research/' | relative_url }}">Explore research</a>
+        <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Download CV <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <aside class="academic-hero__aside" aria-label="Current research focus">
+      <span class="academic-aside-label">Current research focus</span>
+      <div class="academic-symbol" aria-hidden="true">∂</div>
+      <h2>Noncommutative geometry</h2>
+      <p>Finite-dimensional models, differential calculi, connections, algebraic flows and spectral behaviour.</p>
+      <div class="academic-aside-rule"></div>
+      <span class="academic-aside-foot">Mathematics <span>×</span> Physics</span>
+    </aside>
+  </div>
+  <div class="academic-hero__footer">
+    <span>Mathematics by training</span>
+    <span>Physics by background</span>
+    <span>Research through structure</span>
+  </div>
+</section>
 
-My academic interests have developed across mathematical physics, theoretical physics and computational modelling. Before my current research, I worked on quantum transport in fractal lattices and on relativistic fluid flows around compact objects, including magnetohydrodynamic effects in accretion systems.
+<section class="academic-section">
+  <div class="academic-section__heading">
+    <p class="academic-eyebrow">Research directions</p>
+    <h2>Three threads in my research</h2>
+  </div>
+  <div class="academic-card-grid">
+    <article class="academic-card">
+      <span class="academic-card__number">01</span>
+      <h3>Noncommutative geometry</h3>
+      <p>Algebraic models of geometric ideas, with particular attention to differential calculi, module connections, states and finite-dimensional flows.</p>
+      <a href="{{ '/research/' | relative_url }}">Current research <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="academic-card">
+      <span class="academic-card__number">02</span>
+      <h3>Relativistic astrophysical flows</h3>
+      <p>Theoretical and numerical work on fluid flows around compact objects, including magnetohydrodynamic effects and accretion-disc modelling.</p>
+      <a href="{{ '/research/' | relative_url }}">Research background <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="academic-card">
+      <span class="academic-card__number">03</span>
+      <h3>Quantum transport in fractals</h3>
+      <p>Earlier project work on quantum transport and structural phase transitions in Sierpiński gaskets and carpets.</p>
+      <a href="{{ '/research/' | relative_url }}">Research background <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</section>
 
-I also enjoy teaching mathematics and mathematical physics, communicating science to wider audiences, and helping to build an active postgraduate research community.
+<section class="academic-section academic-section--split">
+  <div>
+    <p class="academic-eyebrow">Beyond research</p>
+    <h2>Teaching, talks and academic community</h2>
+  </div>
+  <div>
+    <p>I teach and support students across mathematics, mathematical physics and engineering-related subjects. I also take part in research presentations, public engagement and postgraduate community-building.</p>
+    <div class="academic-link-list">
+      <a href="{{ '/teaching/' | relative_url }}">Teaching and modules <span>↗</span></a>
+      <a href="{{ '/talks/' | relative_url }}">Talks, conferences and posters <span>↗</span></a>
+      <a href="{{ '/outreach/' | relative_url }}">Outreach and academic service <span>↗</span></a>
+    </div>
+  </div>
+</section>
 
-## Research interests
-
-- Noncommutative geometry and noncommutative differential calculus
-- Mathematical structures in theoretical and quantum physics
-- Algebraic flows, states and spectral properties of finite-dimensional models
-- Relativistic astrophysical flows and magnetohydrodynamics
-- Quantum transport and phase transitions in fractal systems
-
-## On this website
-
-- [Research]({{ '/research/' | relative_url }}) — research themes and selected projects.
-- [Publications]({{ '/publications/' | relative_url }}) — papers and preprints, listed from BibTeX.
-- [Teaching]({{ '/teaching/' | relative_url }}) — modules supported and teaching experience.
-- [Talks and conferences]({{ '/talks/' | relative_url }}) — presentations, posters and workshops.
-- [Thesis]({{ '/thesis/' | relative_url }}) — MSc by Research project and thesis PDF.
-- [Curriculum vitae]({{ '/cv/' | relative_url }}) — HTML summary and downloadable PDF.
-
-## Contact
-
-For academic enquiries, please contact me at [manab.mukherjee@swansea.ac.uk](mailto:manab.mukherjee@swansea.ac.uk). You can also reach me at [manabmukherjee1@gmail.com](mailto:manabmukherjee1@gmail.com).
-
-[GitHub repository](https://github.com/quirky-mathphysicist) · [Download my CV]({{ '/assets/pdf/Manab_Mukherjee_CV.pdf' | relative_url }})
+<section class="academic-contact-band">
+  <div>
+    <p class="academic-eyebrow">Get in touch</p>
+    <h2>For research, teaching or academic enquiries</h2>
+    <p>I'm happy to hear from researchers, students and colleagues working in related areas.</p>
+  </div>
+  <a class="academic-button academic-button--light" href="mailto:manab.mukherjee@swansea.ac.uk">Email me <span aria-hidden="true">↗</span></a>
+</section>
