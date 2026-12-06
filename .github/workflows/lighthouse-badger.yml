@@ -1,8 +1,8 @@
 # Lighthouse audit for the personal academic website.
 name: Lighthouse Badger
 
+# Run this manually after GitHub Pages is configured and the site is publicly available.
 on:
-  page_build:
   workflow_dispatch:
 
 permissions:
