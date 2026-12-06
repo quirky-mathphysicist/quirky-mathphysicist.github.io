@@ -14,13 +14,13 @@ To replace the CV, keep the same filename and upload the new PDF to that locatio
 
 Each module has its own folder. Upload any number of PDFs to the appropriate directory. The Teaching page automatically lists all PDFs in each folder after the site is rebuilt.
 
-| Module | Upload folder |
-| --- | --- |
-| MA-111 — Foundations of Algebra | `assets/pdf/teaching/MA-111/` |
-| MA-282 — Game Theory and Optimization | `assets/pdf/teaching/MA-282/` |
-| EGA-228 — Aerospace Control | `assets/pdf/teaching/EGA-228/` |
-| MA 142 — Mechanics and Dynamics | `assets/pdf/teaching/MA-142/` |
-| MA-212 — Groups and Rings | `assets/pdf/teaching/MA-212/` |
+| Module                                       | Upload folder                     |
+| -------------------------------------------- | --------------------------------- |
+| MA-111 — Foundations of Algebra              | `assets/pdf/teaching/MA-111/`    |
+| MA-282 — Game Theory and Optimization        | `assets/pdf/teaching/MA-282/`    |
+| EGA-228 — Aerospace Control                  | `assets/pdf/teaching/EGA-228/` |
+| MA 142 — Mechanics and Dynamics              | `assets/pdf/teaching/MA-142/`    |
+| MA-212 — Groups and Rings                    | `assets/pdf/teaching/MA-212/`    |
 | EGA-126 — Applied Mechanics (Laboratories) | `assets/pdf/teaching/EGA-126/` |
 
 Suggested file names include `MA-111-module-outline.pdf`, `MA-111-problem-sheet-01.pdf`, and `MA-111-worked-examples.pdf`. You can add multiple PDFs to a module directory.
