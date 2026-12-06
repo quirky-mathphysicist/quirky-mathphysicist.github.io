@@ -11,9 +11,7 @@ contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Academic website of Manab Mukherjee: mathematics, noncommutative geometry, mathematical physics, research and teaching.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Academic profile, research, teaching and publications.
+  © Manab Mukherjee · Academic research, teaching and scientific communication.
 keywords: mathematics, mathematical-physics, theoretical-physics, noncommutative-geometry, academic-website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -99,7 +97,7 @@ navbar_fixed: false
 footer_fixed: false
 search_enabled: true
 socials_in_search: true
-posts_in_search: true
+posts_in_search: false
 bib_search: true
 
 # Dimensions
