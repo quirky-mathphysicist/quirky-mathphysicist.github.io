@@ -7,47 +7,52 @@ nav: true
 nav_order: 6
 ---
 
-# Manab Mukherjee
+<div class="academic-page-intro">
+  <p class="academic-eyebrow">Curriculum vitae</p>
+  <h1>Manab Mukherjee</h1>
+  <p class="academic-lede">Mathematics · Mathematical Physics · Theoretical Physics</p>
+  <div class="academic-actions">
+    <a class="academic-button academic-button--primary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Download full CV <span aria-hidden="true">↓</span></a>
+    <a class="academic-button academic-button--secondary" href="mailto:manab.mukherjee@swansea.ac.uk">Contact</a>
+  </div>
+</div>
 
-**Mathematics · Mathematical Physics · Theoretical Physics**  
-Swansea University  
-[manab.mukherjee@swansea.ac.uk](mailto:manab.mukherjee@swansea.ac.uk) · [manabmukherjee1@gmail.com](mailto:manabmukherjee1@gmail.com)
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Education</p>
+  <div class="academic-cv-list">
+    <article><span>2024–present</span><div><h2>MSc by Research in Mathematics</h2><p>Swansea University</p></div></article>
+    <article><span>2018–2021</span><div><h2>MSc in Physics · Solid State Physics</h2><p>Osmania University · First Division with Distinction</p></div></article>
+    <article><span>2013–2017</span><div><h2>BSc Honours in Physics</h2><p>Ramakrishna Mission Vivekananda Centenary College</p></div></article>
+  </div>
+</section>
 
-[Download the full CV (PDF)]({{ '/assets/pdf/Manab_Mukherjee_CV.pdf' | relative_url }})
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Research experience</p>
+  <div class="academic-cv-list">
+    <article><span>2024–present</span><div><h2>Swansea University</h2><p>Noncommutative differential geometry, differential calculi, bimodule connections, noncommutative parallel transport and operator-algebraic methods in mathematical physics. Supervisors: Edwin Beggs and Tomasz Brzeziński.</p></div></article>
+    <article><span>2021–2022</span><div><h2>Aryabhatta Research Institute of Observational Sciences</h2><p>Theoretical and numerical study of relativistic fluid flows around compact objects, including magnetohydrodynamics and accretion discs. Supervisor: Dr Indranil Chattopadhyay.</p></div></article>
+    <article><span>2019</span><div><h2>Indian Statistical Institute, Kolkata</h2><p>Quantum transport and structural phase transitions in Sierpiński fractal lattices. Supervisor: Dr Santanu K. Maity.</p></div></article>
+  </div>
+</section>
 
-## Education
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Teaching</p>
+  <h2>University teaching and student support</h2>
+  <p>Learning Demonstrator / Teaching Assistant and Mathematics and Statistics Advisor at Swansea University (2025–present). Modules supported include Foundations of Algebra, Game Theory and Optimization, Aerospace Control, Mechanics and Dynamics, Groups and Rings, and Applied Mechanics laboratories. Earlier teaching includes special classes in General Solid-State Physics at Osmania University (2019).</p>
+  <p><a href="{{ '/teaching/' | relative_url }}">View teaching modules and resources →</a></p>
+</section>
 
-- **MSc by Research in Mathematics**, Swansea University — 2024–present.
-- **MSc in Physics (Solid State Physics)**, Osmania University — 2018–2021. First Division with Distinction.
-- **BSc Honours in Physics**, Ramakrishna Mission Vivekananda Centenary College — 2013–2017.
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Computing and mathematical tools</p>
+  <div class="academic-tag-list">
+    <span>Mathematica</span><span>MATLAB</span><span>Python</span><span>C++</span><span>LaTeX</span><span>TikZ</span><span>Beamer</span>
+  </div>
+</section>
 
-## Research experience
-
-- **Swansea University, Mathematics (2024–present):** noncommutative differential geometry, differential calculi, bimodule connections, noncommutative parallel transport and operator-algebraic methods in mathematical physics. Supervisors: Edwin Beggs and Tomasz Brzeziński.
-- **Aryabhatta Research Institute of Observational Sciences (2021–2022):** theoretical and numerical study of relativistic fluid flows around compact objects, including magnetohydrodynamics and accretion discs. Supervisor: Dr Indranil Chattopadhyay.
-- **Indian Statistical Institute, Kolkata (2019):** quantum transport and structural phase transitions in Sierpiński fractal lattices. Supervisor: Dr Santanu K. Maity.
-
-## Teaching
-
-Learning Demonstrator / Teaching Assistant and Mathematics and Statistics Advisor at Swansea University (2025–present). Modules supported include Foundations of Algebra, Game Theory and Optimization, Aerospace Control, Mechanics and Dynamics, Groups and Rings, and Applied Mechanics laboratories. Earlier teaching includes special classes in General Solid-State Physics at Osmania University (2019).
-
-## Computing and mathematical tools
-
-Mathematica, MATLAB, Python, C++, LaTeX, TikZ and Beamer. Experience includes symbolic computation, numerical integration, ODE/PDE solving, data analysis and visualisation.
-
-## Awards
-
-- INSPIRE Scholarship, Department of Science and Technology, Government of India (2013), awarded for ranking among the top 1% of students in the state in the Class XII examination.
-- Government of West Bengal scholarship for ranking among the top 100 students in the Madhyamik (Class X) examination.
-
-## Full CV
-
-<iframe
-  src="{{ '/assets/pdf/Manab_Mukherjee_CV.pdf' | relative_url }}"
-  width="100%"
-  height="950"
-  loading="lazy"
-  title="Manab Mukherjee — Curriculum Vitae">
-</iframe>
-
-If the PDF preview is not displayed by your browser, use the download link above.
+<section class="academic-content-section academic-content-section--last">
+  <p class="academic-eyebrow">Full CV document</p>
+  <h2>Read the current CV online</h2>
+  <div class="academic-document-frame">
+    <iframe src="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}" title="Manab Mukherjee CV PDF" loading="lazy"></iframe>
+  </div>
+</section>
