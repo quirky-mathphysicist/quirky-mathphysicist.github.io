@@ -2,6 +2,16 @@
 
 This website is built with Jekyll and al-folio, with a site-specific academic design. You do not need to use Git commands or a terminal for normal updates. The GitHub website editor and file uploader are sufficient.
 
+## One-time GitHub Pages setup
+
+The repository builds the complete website itself and publishes the built files using GitHub's official Pages deployment actions.
+
+1. Open the repository's [Pages settings](https://github.com/quirky-mathphysicist/quirky-mathphysicist.github.io/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Save the setting if GitHub presents a Save button.
+
+Do not select `main` or `gh-pages` as a branch source. The workflow builds the site with the correct Ruby dependencies and deploys the finished static site as a Pages artifact. This avoids GitHub's separate default Jekyll builder trying to load the local `al_folio_core` theme.
+
 ## Uploading or replacing your CV
 
 The CV page currently links to:
@@ -77,9 +87,9 @@ When replacing a file, keep the existing filename so that links continue to work
 
 ## How publishing works
 
-Changes pushed to the `main` branch trigger the **Deploy site** GitHub Actions workflow. The site is published to the `gh-pages` branch after a successful build.
+After the one-time Pages setup above, changes pushed to the `main` branch trigger the **Deploy site** workflow. It builds the website and deploys it directly to GitHub Pages. You do not need to edit the `gh-pages` branch or run a manual deployment. A PDF will appear in the automatic page listings after it has been committed and the deployment has completed.
 
-Check the repository's **Actions** tab if a change does not appear on the website. A PDF will only appear in the automatic page listings after it has been committed and the deployment has completed.
+Check the repository's **Actions** tab if a change does not appear on the website. The **Deploy site** workflow should finish successfully, and the deploy job should report a GitHub Pages URL.
 
 ## Public files and permissions
 
