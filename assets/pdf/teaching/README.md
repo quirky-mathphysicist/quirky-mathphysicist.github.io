@@ -5,6 +5,7 @@ Upload module materials into the folder named for the module code. The Teaching 
 Use clear filenames, for example `MA-111-week-01-algebra.pdf` or `MA-111-module-outline.pdf`.
 
 The module folders are:
+
 - `MA-111/`
 - `MA-282/`
 - `EGA-228/`
