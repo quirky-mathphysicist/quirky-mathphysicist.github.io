@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://quirky-mathphysicist.github.io/sitemap.xml
