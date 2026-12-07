@@ -2,46 +2,34 @@
 layout: page
 title: Teaching
 permalink: /teaching/
-description: Teaching experience, university modules and teaching resources.
+description: Teaching experience and module areas across mathematics, mathematical physics and engineering.
 nav: true
 nav_order: 3
 ---
 
-<div class="academic-page-intro">
+<div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Teaching profile</p>
-  <h1>Teaching, modules and learning resources</h1>
-  <p class="academic-lede">I support students in mathematics, mathematical physics and engineering-related subjects through problem-solving classes, assignment support, mathematical explanation and computational demonstrations.</p>
+  <h1>Mathematics in theory, modelling and application</h1>
+  <p class="academic-lede">My teaching and student-support work spans foundational mathematics, abstract algebra, mechanics, optimisation and engineering control. I aim to make the structure behind a method clear, connect equations to applications, and help students develop confidence in solving problems independently.</p>
 </div>
 
 <section class="academic-content-section">
   <p class="academic-eyebrow">Swansea University · 2025–present</p>
   <h2>Learning Demonstrator / Teaching Assistant</h2>
-  <p>Modules supported are listed below. Each module has its own resource folder. Upload PDF module outlines, handouts, tutorial sheets, worked examples or teaching material into the matching folder; the website will list PDFs in that folder automatically after the next deployment.</p>
+  <p>I have supported undergraduate teaching across mathematics and engineering-related modules through problem-solving classes, mathematical explanation, assignment support and laboratory teaching. The module summaries below are brief subject guides, not downloadable module handbooks; module codes are retained as recorded in my teaching history.</p>
 
   <div class="academic-module-grid">
     {% assign module_list = site.data.teaching.modules %}
     {% for module in module_list %}
-      {% assign module_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains module.resource_folder" | sort: "path" %}
-      <article class="academic-module-card">
+      <article class="academic-module-card academic-module-card--teaching">
         <div class="academic-module-card__top">
           <span class="academic-module-code">{{ module.code }}</span>
           <span class="academic-module-kind">{{ module.kind }}</span>
         </div>
         <h3>{{ module.title }}</h3>
         <p>{{ module.description }}</p>
-        {% if module_files.size > 0 %}
-          <div class="academic-resource-list">
-            <p class="academic-resource-label">Available PDFs</p>
-            {% for file in module_files %}
-              <a href="{{ file.path | relative_url }}"><span>PDF</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
-            {% endfor %}
-          </div>
-        {% else %}
-          <div class="academic-upload-note">
-            <strong>Resource folder ready</strong>
-            <code>{{ module.resource_folder }}</code>
-            <span>Upload one or more PDFs here.</span>
-          </div>
+        {% if module.source_url %}
+          <a class="academic-module-source" href="{{ module.source_url }}" target="_blank" rel="noopener">Swansea course information <span aria-hidden="true">↗</span></a>
         {% endif %}
       </article>
     {% endfor %}
@@ -52,7 +40,7 @@ nav_order: 3
 <section class="academic-content-section">
   <p class="academic-eyebrow">Swansea University · 2026–present</p>
   <h2>Mathematics and Statistics Advisor</h2>
-  <p>Leading problem-solving classes and supporting students from across the university in mathematics, mathematical physics and statistics.</p>
+  <p>Leading problem-solving classes and supporting students from across the university in mathematics, mathematical physics and statistics. The role involves helping students connect abstract methods to worked examples, interpret problems carefully and build effective independent study habits.</p>
 </section>
 
 <section class="academic-content-section">
@@ -65,11 +53,12 @@ nav_order: 3
   <div class="academic-project-heading">
     <span class="academic-project-index">SALT</span>
     <div>
-      <p class="academic-eyebrow">Teaching talk · Swansea · 2026</p>
-      <h2>SALT Swansea 2026</h2>
+      <p class="academic-eyebrow">Teaching presentation · Swansea University · 2026</p>
+      <h2>Swansea Academy of Learning and Teaching</h2>
     </div>
   </div>
-  <p>This section is reserved for the PDF from your SALT Swansea 2026 teaching talk. Upload the slides or talk handout into the folder below. The site will automatically display the file link and an embedded preview.</p>
+  <p>The Swansea Academy of Learning and Teaching (SALT) supports the enhancement of learning and teaching across the University through resources, professional development and opportunities to share effective practice. Its annual learning and teaching conference brings colleagues together to present ideas, discuss student learning and exchange approaches to teaching.</p>
+  <p>My 2026 contribution is recorded here as a teaching presentation. I have not added a title or abstract that has not been supplied. You can read more about <a href="https://www.swansea.ac.uk/teaching-excellence/a-pinch-of-salt/podcast-38/" target="_blank" rel="noopener">contributing to the SALT conference</a> and the University's <a href="https://www.swansea.ac.uk/teaching-excellence/learning-and-teaching-conference-2024/" target="_blank" rel="noopener">annual learning and teaching conference</a>.</p>
   {% assign salt_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/teaching-talks/SALT-Swansea-2026/'" | sort: "path" %}
   {% if salt_files.size > 0 %}
     <div class="academic-resource-list">
@@ -78,15 +67,15 @@ nav_order: 3
       {% endfor %}
     </div>
     <div class="academic-document-frame">
-      <iframe src="{{ salt_files.first.path | relative_url }}" title="SALT Swansea 2026 teaching talk PDF" loading="lazy"></iframe>
+      <iframe src="{{ salt_files.first.path | relative_url }}" title="SALT Swansea 2026 teaching presentation PDF" loading="lazy"></iframe>
     </div>
   {% else %}
     <div class="academic-upload-panel">
       <span class="academic-upload-panel__icon">＋</span>
       <div>
-        <strong>Upload the SALT Swansea 2026 PDF</strong>
+        <strong>PDF upload area for the 2026 SALT presentation</strong>
         <code>assets/pdf/teaching-talks/SALT-Swansea-2026/</code>
-        <p>Open this folder in GitHub, choose <em>Add file → Upload files</em>, and commit your PDF. No page editing is needed.</p>
+        <p>Upload the slides or handout as a PDF in this folder. The file link and embedded preview will appear here after the next deployment.</p>
       </div>
     </div>
   {% endif %}

@@ -2,82 +2,45 @@
 layout: page
 title: Talks & Conferences
 permalink: /talks/
-description: Research talks, conference presentations, posters and workshops.
+description: Selected research presentation with a dedicated PDF area.
 nav: true
 nav_order: 4
 ---
 
-<div class="academic-page-intro">
-  <p class="academic-eyebrow">Academic presentations</p>
-  <h1>Talks, conferences and posters</h1>
-  <p class="academic-lede">A record of research presentations, poster contributions and workshops. Presentation PDFs are collected automatically from the upload folder below.</p>
+<div class="academic-page-intro academic-page-intro--physics">
+  <p class="academic-eyebrow">Research presentation</p>
+  <h1>Talks and conferences</h1>
+  <p class="academic-lede">This page lists research presentations for which I intend to make the corresponding slides or handout available. Other activities remain on the full CV.</p>
 </div>
 
-<section class="academic-content-section">
-  <div class="academic-timeline">
-    <article class="academic-timeline-item">
-      <span class="academic-timeline-date">July 2025</span>
-      <div>
-        <h2>A Quantum of Noncommutativity</h2>
-        <p class="academic-muted">Ambleside, United Kingdom</p>
-        <p>Presented research and results on noncommutative Morse theory.</p>
-      </div>
-    </article>
-    <article class="academic-timeline-item">
-      <span class="academic-timeline-date">November 2019</span>
-      <div>
-        <h2>Physics of the Standard Model and Beyond</h2>
-        <p class="academic-muted">Student-organised seminars · Osmania University</p>
-        <p>Presentation on the physics of the Standard Model and physics beyond it.</p>
-      </div>
-    </article>
-    <article class="academic-timeline-item">
-      <span class="academic-timeline-date">September 2019</span>
-      <div>
-        <h2>International Conference in Physics</h2>
-        <p class="academic-muted">Birla Science Centre · Hyderabad</p>
-        <p>Poster presentation. The poster title was not specified in the CV used to prepare this page.</p>
-      </div>
-    </article>
-    <article class="academic-timeline-item">
-      <span class="academic-timeline-date">February 2019</span>
-      <div>
-        <h2>Negative Mass and its Characteristics</h2>
-        <p class="academic-muted">Physics Department · Osmania University</p>
-        <p>Poster presentation.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="academic-content-section">
-  <p class="academic-eyebrow">Workshops and technical events</p>
-  <h2>Workshops attended</h2>
-  <div class="academic-event-list">
-    <article><span>April 2019</span><div><h3>Workshop on Materials Characterization</h3><p>Training in the characterisation of novel materials using X-ray diffraction (XRD) and a P–E loop tracer to study hysteresis behaviour.</p></div></article>
-    <article><span>April 2021</span><div><h3>RAD@home RGB maker image analysis</h3><p>Image-analysis activity using Giant Metrewave Radio Telescope (GMRT) data.</p></div></article>
-  </div>
-</section>
-
 <section class="academic-content-section academic-content-section--last">
-  <p class="academic-eyebrow">Slides and posters</p>
-  <h2>Presentation PDF library</h2>
-  <p>Upload talk slides, conference presentations and posters as PDF files into <code>assets/pdf/talks/</code>. Every PDF in that folder will appear here automatically.</p>
-  {% assign presentation_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/talks/'" | sort: "path" %}
-  {% if presentation_files.size > 0 %}
-    <div class="academic-resource-list">
-      {% for file in presentation_files %}
-        <a href="{{ file.path | relative_url }}"><span>PDF</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
-      {% endfor %}
+  <article class="academic-talk-card">
+    <div class="academic-talk-card__date">
+      <span>May</span>
+      <strong>2026</strong>
     </div>
-  {% else %}
-    <div class="academic-upload-panel">
-      <span class="academic-upload-panel__icon">＋</span>
-      <div>
-        <strong>No presentation PDFs uploaded yet</strong>
-        <code>assets/pdf/talks/</code>
-        <p>Upload the corresponding talk or poster PDF to this folder. The list above will update after deployment.</p>
-      </div>
+    <div class="academic-talk-card__body">
+      <p class="academic-eyebrow">Wales Mathematics Colloquium</p>
+      <h2>Noncommutative Morse Theory</h2>
+      <p class="academic-muted">Gregynog Hall · Newtown · Wales</p>
+      <p>Research presentation on the finite-dimensional noncommutative-geometric framework for Morse-type flows, including algebraic gradient dynamics, finite-group examples and the structure of evolving states.</p>
+      {% assign talk_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/talks/noncommutative-morse-theory-wales-mathematics-colloquium-may-2026/'" | sort: "path" %}
+      {% if talk_files.size > 0 %}
+        <div class="academic-resource-list">
+          {% for file in talk_files %}
+            <a href="{{ file.path | relative_url }}"><span>PDF</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
+          {% endfor %}
+        </div>
+        <div class="academic-document-frame">
+          <iframe src="{{ talk_files.first.path | relative_url }}" title="Noncommutative Morse Theory - Wales Mathematics Colloquium talk PDF" loading="lazy"></iframe>
+        </div>
+      {% else %}
+        <div class="academic-talk-upload">
+          <strong>Slides / handout</strong>
+          <code>assets/pdf/talks/noncommutative-morse-theory-wales-mathematics-colloquium-may-2026/</code>
+          <p>Upload the PDF for this presentation into its own folder. It will appear directly alongside this talk after deployment.</p>
+        </div>
+      {% endif %}
     </div>
-  {% endif %}
+  </article>
 </section>

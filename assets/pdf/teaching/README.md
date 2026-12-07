@@ -1,16 +1,6 @@
-# Teaching module PDFs
+# Teaching page
 
-Upload module materials into the folder named for the module code. The Teaching page automatically lists every PDF in each module folder.
+The Teaching page is descriptive: it lists the modules and teaching areas, with short subject summaries. No module PDFs or module resource lists are maintained here.
 
-Use clear filenames, for example `MA-111-week-01-algebra.pdf` or `MA-111-module-outline.pdf`.
+Module descriptions are stored in `_data/teaching.yml`. The SALT 2026 teaching presentation has a separate PDF upload area in `assets/pdf/teaching-talks/SALT-Swansea-2026/`.
 
-The module folders are:
-
-- `MA-111/`
-- `MA-282/`
-- `EGA-228/`
-- `MA-142/`
-- `MA-212/`
-- `EGA-126/`
-
-Only upload material that you have permission to share publicly. Do not upload students' work, marks, personal data or internal course documents.

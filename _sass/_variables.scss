@@ -810,3 +810,310 @@ body pre {
     transition: none;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   Physics-led visual treatment: state space, dynamics and mathematical texture
+   -------------------------------------------------------------------------- */
+
+.academic-hero {
+  background:
+    linear-gradient(rgba(146, 197, 190, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(146, 197, 190, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 78% 25%, rgba(94, 178, 171, 0.20), transparent 24rem),
+    linear-gradient(135deg, #102631 0%, #173d49 58%, #102630 100%);
+  background-size: 32px 32px, 32px 32px, auto, auto;
+  border-color: #34545b;
+  color: #e8f0ec;
+}
+
+.academic-hero__topline,
+.academic-hero__footer {
+  color: #aac4bf;
+}
+
+.academic-hero .academic-eyebrow,
+.academic-hero .academic-kicker {
+  color: #91d2c7;
+}
+
+.academic-hero h1 {
+  color: #f3f5ef;
+}
+
+.academic-hero h1 span {
+  color: #8fd0c4;
+}
+
+.academic-hero .academic-lede {
+  color: #e3eeea;
+}
+
+.academic-hero .academic-intro {
+  color: #b7cbc7;
+}
+
+.academic-hero .academic-button--primary {
+  background: #79c6bb;
+  border-color: #79c6bb;
+  color: #102630 !important;
+}
+
+.academic-hero .academic-button--secondary {
+  border-color: rgba(205, 229, 222, 0.62);
+  color: #e6f0eb !important;
+}
+
+.academic-hero .academic-button--secondary:hover {
+  background: rgba(205, 229, 222, 0.08);
+  color: #ffffff !important;
+}
+
+.academic-hero__aside--physics {
+  background: rgba(8, 24, 32, 0.52);
+  border-color: rgba(151, 205, 195, 0.25);
+  flex-basis: 360px;
+  max-width: 390px;
+}
+
+.physics-hero-figure {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(110, 194, 186, 0.10), transparent 65%),
+    rgba(5, 17, 23, 0.22);
+  border: 1px solid rgba(151, 205, 195, 0.18);
+  border-radius: 8px;
+  margin: 0.9rem 0 1rem;
+  padding: 0.25rem;
+}
+
+.physics-hero-figure svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  width: 100%;
+}
+
+.physics-hero-figure__caption {
+  color: #9fbdb7;
+  font-family: "DM Mono", monospace;
+  font-size: 0.61rem;
+  letter-spacing: 0.08em;
+  padding: 0 0.65rem 0.55rem;
+  text-transform: uppercase;
+}
+
+.academic-hero__aside--physics h2 {
+  font-size: 1.55rem;
+}
+
+.academic-hero__aside--physics p {
+  color: #bfd1cb;
+}
+
+.academic-card--physics {
+  background:
+    linear-gradient(145deg, rgba(116, 191, 181, 0.055), transparent 62%),
+    var(--global-card-bg-color);
+  border-top: 2px solid rgba(100, 180, 169, 0.72);
+}
+
+.academic-card--physics .academic-card__number {
+  color: var(--global-theme-color);
+  font-size: 0.66rem;
+}
+
+.academic-equation-band {
+  align-items: center;
+  background:
+    radial-gradient(circle at 90% 20%, rgba(121, 198, 187, 0.16), transparent 16rem),
+    #183945;
+  border: 1px solid #31535d;
+  border-radius: 10px;
+  color: #e9f1ed;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(230px, 0.9fr);
+  margin: 3.8rem 0;
+  padding: clamp(1.4rem, 3.5vw, 2.4rem);
+}
+
+.academic-equation-band h2 {
+  color: #ffffff;
+  margin-bottom: 0.55rem;
+}
+
+.academic-equation-band p:not(.academic-eyebrow) {
+  color: #c2d3ce;
+  margin-bottom: 0;
+}
+
+.academic-equation-band .academic-eyebrow {
+  color: #91d2c7;
+}
+
+.academic-equation-band__formula {
+  border-left: 1px solid rgba(201, 225, 216, 0.25);
+  color: #f0c38e;
+  font-family: "DM Mono", monospace;
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  line-height: 1.4;
+  padding: 1rem 0 1rem 1.5rem;
+  text-align: center;
+}
+
+.academic-equation-band__formula span {
+  color: #9ebbb5;
+  display: block;
+  font-size: 0.61rem;
+  letter-spacing: 0.08em;
+  margin-top: 0.6rem;
+  text-transform: uppercase;
+}
+
+.academic-page-intro--physics {
+  background:
+    linear-gradient(rgba(100, 180, 169, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100, 180, 169, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  border-bottom: 1px solid var(--global-divider-color);
+  border-left: 2px solid var(--global-theme-color);
+  padding: 1.35rem 1.4rem 1.9rem;
+}
+
+.academic-equation-panel {
+  align-items: center;
+  background: rgba(100, 180, 169, 0.075);
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 7px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 2rem;
+  margin: 1.2rem 0 1.4rem;
+  padding: 1rem 1.25rem;
+}
+
+.academic-equation {
+  color: var(--global-theme-color);
+  font-family: "DM Mono", monospace;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+}
+
+.academic-module-card--teaching {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+}
+
+.academic-module-source {
+  border-top: 1px solid var(--global-divider-color);
+  font-family: "DM Mono", monospace;
+  font-size: 0.69rem;
+  margin-top: auto;
+  padding-top: 0.7rem;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.academic-module-source span {
+  margin-left: 0.25rem;
+}
+
+.academic-talk-card {
+  display: grid;
+  gap: 1.6rem;
+  grid-template-columns: 100px minmax(0, 1fr);
+}
+
+.academic-talk-card__date {
+  align-items: center;
+  align-self: start;
+  background: rgba(100, 180, 169, 0.10);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  color: var(--global-theme-color);
+  display: flex;
+  flex-direction: column;
+  padding: 0.8rem 0.5rem;
+}
+
+.academic-talk-card__date span {
+  font-family: "DM Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.academic-talk-card__date strong {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.8rem;
+}
+
+.academic-talk-card__body h2 {
+  margin: 0.2rem 0 0.4rem;
+}
+
+.academic-talk-upload {
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid #c96f55;
+  border-radius: 7px;
+  margin-top: 1.3rem;
+  padding: 1rem 1.2rem;
+}
+
+.academic-talk-upload strong {
+  display: block;
+  font-family: "DM Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.academic-talk-upload code {
+  display: block;
+  margin: 0.45rem 0;
+  overflow-wrap: anywhere;
+}
+
+.academic-talk-upload p {
+  color: var(--global-text-color-light);
+  font-size: 0.87rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .academic-equation-band {
+    grid-template-columns: 1fr;
+  }
+
+  .academic-equation-band__formula {
+    border-left: 0;
+    border-top: 1px solid rgba(201, 225, 216, 0.25);
+    padding: 1.2rem 0 0;
+  }
+
+  .academic-talk-card {
+    grid-template-columns: 1fr;
+  }
+
+  .academic-talk-card__date {
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 0.55rem;
+    justify-self: start;
+    padding: 0.4rem 0.7rem;
+  }
+
+  .academic-talk-card__date strong {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .physics-hero-figure *,
+  .academic-card {
+    animation: none !important;
+    transition: none !important;
+  }
+}
