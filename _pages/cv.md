@@ -12,7 +12,7 @@ nav_order: 6
   <h1>Manab Mukherjee</h1>
   <p class="academic-lede">Mathematics · Mathematical Physics · Theoretical Physics</p>
   <div class="academic-actions">
-    <a class="academic-button academic-button--primary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Download full CV <span aria-hidden="true">↓</span></a>
+    <a class="academic-button academic-button--primary" href="{{ '/assets/pdf/Academic_CV%20(1).pdf' | relative_url }}">Download full CV <span aria-hidden="true">↓</span></a>
     <a class="academic-button academic-button--secondary" href="mailto:manab.mukherjee@swansea.ac.uk">Contact</a>
   </div>
 </div>
@@ -53,6 +53,6 @@ nav_order: 6
   <h2>Read the current CV online</h2>
   <p>The full downloadable CV contains the broader academic record and additional earlier experience.</p>
   <div class="academic-document-frame">
-    <iframe src="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}" title="Manab Mukherjee CV PDF" loading="lazy"></iframe>
+    <iframe src="{{ '/assets/pdf/Academic_CV%20(1).pdf' | relative_url }}" title="Manab Mukherjee CV PDF" loading="lazy"></iframe>
   </div>
 </section>
