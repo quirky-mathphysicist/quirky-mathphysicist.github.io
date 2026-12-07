@@ -1,7 +1,14 @@
-# SALT Swansea 2026 — Teaching talk
+# SALT Final 2026 — teaching presentation
 
-Upload the teaching talk slides or handout as a PDF into this folder. The Teaching page automatically lists the PDF files and embeds a preview of the first one.
+**Session:** Student Engagement through Active Learning and Teaching
 
-You do not need to edit the website page after uploading. Keep the filename descriptive, for example `SALT-Swansea-2026-teaching-talk.pdf`.
+**Presentation:** *Demystifying the “Scariest Subject”: Collaborative Strategies for Cross-Disciplinary Mathematics*
 
-Do not expand the acronym or add a talk title on the public site until the official event name and presentation title have been confirmed.
+Upload the original PowerPoint file and/or a PDF export into this folder. The Teaching page lists both file types and embeds a preview when a PDF is present.
+
+Suggested filenames:
+
+- `SALT-final-2026.pptx`
+- `SALT-final-2026.pdf`
+
+You do not need to edit the Teaching page after uploading. Only share files that are suitable for public access.
