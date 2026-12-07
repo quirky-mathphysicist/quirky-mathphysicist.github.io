@@ -24,7 +24,7 @@ latest_posts:
       <p class="academic-intro">My MSc by Research explored Morse-type dynamics in noncommutative geometry, bringing together differential calculi, operator and matrix methods, and the geometry of quantum states. My current interests extend to quantum flows on Hopf algebras and completely positive maps through the KSGNS construction. I am also keen to develop in related areas of mathematical and theoretical physics.</p>
       <div class="academic-actions">
         <a class="academic-button academic-button--primary" href="{{ '/research/' | relative_url }}">Explore research</a>
-        <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Download CV <span aria-hidden="true">↗</span></a>
+        <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV%20(1).pdf' | relative_url }}">Download CV <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <aside class="academic-hero__aside academic-hero__aside--physics" aria-label="Mathematical and quantum geometry">
