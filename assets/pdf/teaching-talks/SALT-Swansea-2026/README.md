@@ -2,7 +2,7 @@
 
 **Session:** Student Engagement through Active Learning and Teaching
 
-**Presentation:** *Demystifying the “Scariest Subject”: Collaborative Strategies for Cross-Disciplinary Mathematics*
+**Presentation:** _Demystifying the “Scariest Subject”: Collaborative Strategies for Cross-Disciplinary Mathematics_
 
 Upload the original PowerPoint file and/or a PDF export into this folder. The Teaching page lists both file types and embeds a preview when a PDF is present.
 
