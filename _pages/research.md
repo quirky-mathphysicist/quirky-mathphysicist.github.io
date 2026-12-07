@@ -2,15 +2,15 @@
 layout: page
 title: Research
 permalink: /research/
-description: Noncommutative geometry, finite-dimensional dynamics and mathematical physics.
+description: Research in mathematical physics, noncommutative geometry, quantum dynamics and operator-algebraic methods.
 nav: true
 nav_order: 1
 ---
 
 <div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Research profile</p>
-  <h1>Noncommutative geometry and the dynamics of states</h1>
-  <p class="academic-lede">My research explores how differential geometry and Morse-type gradient dynamics can be reformulated on finite-dimensional noncommutative spaces, and how the resulting flows connect to operator theory and quantum-state geometry.</p>
+  <h1>Geometry, algebra and dynamics in mathematical physics</h1>
+  <p class="academic-lede">My research background is in noncommutative geometry and Morse-type dynamics. My current interests extend to quantum flows on Hopf algebras and completely positive maps, with a broader interest in mathematical structures that illuminate questions in quantum and theoretical physics.</p>
 </div>
 
 <section class="academic-content-section">
@@ -29,10 +29,10 @@ nav_order: 1
 <section class="academic-content-section">
   <p class="academic-eyebrow">01 · Discrete geometry</p>
   <h2>Finite groups, differential calculi and Cayley graphs</h2>
-  <p>For a finite group G, the algebra of complex-valued functions on G provides a concrete noncommutative-geometric test bed. Left-covariant differential calculi can be described using subsets of group elements, with the corresponding Cayley graph encoding the allowed discrete directions. This makes it possible to write down differential forms, vector fields and metrics explicitly, rather than relying only on abstract existence statements.</p>
-  <p>The thesis develops examples for the cyclic group ℤ₆ and the symmetric group S₃. These give two small but structurally different settings in which the same flow construction can be calculated and compared.</p>
+  <p>For a finite group G, the algebra of complex-valued functions on G provides a concrete setting for noncommutative-geometric constructions. Left-covariant differential calculi can be described using subsets of group elements, with the corresponding Cayley graph encoding the allowed discrete directions. This makes it possible to write down differential forms, vector fields and metrics explicitly.</p>
+  <p>The thesis develops examples for the cyclic group ℤ₆ and the symmetric group S₃. These examples provide two small but structurally different settings in which the same flow construction can be calculated and compared.</p>
   <div class="academic-tag-list">
-    <span>Finite-group algebras</span><span>Cayley graphs</span><span>Differential calculi</span><span>Bimodules</span><span>Connections</span>
+    <span>Differential calculi</span><span>Bimodules</span><span>Connections</span><span>Finite-group geometry</span>
   </div>
 </section>
 
@@ -51,7 +51,7 @@ nav_order: 1
 
 <section class="academic-content-section">
   <p class="academic-eyebrow">03 · Quantum-state geometry</p>
-  <h2>The matrix algebra M₂(ℂ) and the Bloch ball</h2>
+  <h2>Matrix algebras, density matrices and the Bloch ball</h2>
   <p>The framework is extended to the algebra of two-by-two complex matrices. In this setting, a non-zero evolving matrix e(t) determines a positive trace-one matrix through</p>
   <div class="academic-equation-panel">
     <span class="academic-equation">ρ(t) = e(t)e(t)† / Tr(e(t)e(t)†)</span>
@@ -60,13 +60,36 @@ nav_order: 1
   <p>The thesis discusses formal parallels with trace-normalised non-Hermitian quantum dynamics. These are mathematical correspondences, not a claim that the constructed flow is a general open-quantum-system model: no general completely positive, trace-preserving or Lindblad representation is established.</p>
 </section>
 
-<section class="academic-content-section academic-content-section--last">
+<section class="academic-content-section">
   <p class="academic-eyebrow">04 · Geometry at a state</p>
   <h2>GNS spaces, critical states and the noncommutative Hessian</h2>
   <p>A state φ on an algebra gives a Hilbert space through the Gelfand–Naimark–Segal (GNS) construction. The thesis uses this representation to define state-dependent tangent and cotangent spaces, so that geometric information can be evaluated at a state even though there is no ordinary underlying point set.</p>
   <p>A critical state is defined by the vanishing of the differential after restriction to that state. At such a state, the Hessian is constructed from a connection applied to the differential of the height function. The thesis proves that this Hessian is independent of the choice of left connection at a critical state and is quantum symmetric in the sense that its exterior antisymmetrisation vanishes.</p>
   <p>These results give a precise local construction, while also making clear where the noncommutative theory differs from the classical one: connections are part of the geometric data, and metric-compatible torsion-free connections need not be unique or even exist in general.</p>
   <p class="academic-muted">The thesis also studies probability distributions associated with finite-group flows and their Shannon entropy, alongside the von Neumann entropy of the two-level density-matrix examples.</p>
+</section>
+
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Current and developing directions</p>
+  <h2>Quantum flows on Hopf algebras</h2>
+  <p>I am exploring how the standard quantum flow generated by a vector field can be formulated for Hopf algebras equipped with left-covariant differential calculi. This asks how a familiar dynamical construction can be carried over to an algebraic setting with quantum-group structure. Taking the vector field to be a gradient recovers a Morse-type flow as a particular case.</p>
+  <p>The broader mathematical questions concern the relationship between algebraic differential geometry, vector fields and the evolution they generate.</p>
+</section>
+
+<section class="academic-content-section">
+  <p class="academic-eyebrow">Current and developing directions</p>
+  <h2>Completely positive maps and the KSGNS construction</h2>
+  <p>A second direction is to extend the description of a time-dependent state beyond maps taking values in scalar-valued functions of time. A moving state can be viewed as a completely positive map from an algebra A to C∞(ℝ). The KSGNS construction gives a way to generalise this to a completely positive map φ: A → B, represented using a bimodule built from A ⊗ B.</p>
+  <p>The associated bimodule connections can be classified. The challenge is to find a useful reformulation of the evolution problem in which these connections lead to tractable equations, while retaining the simpler real-vector-field picture available for scalar time evolution. This brings together completely positive maps, bimodule geometry and dynamical systems.</p>
+</section>
+
+<section class="academic-content-section academic-content-section--last">
+  <p class="academic-eyebrow">Broader research interests</p>
+  <h2>Open to related areas of mathematical and theoretical physics</h2>
+  <p>These projects are current directions rather than limits on the questions I would like to pursue. I am open to PhD research across mathematical physics and theoretical physics, particularly where geometry, algebra, operator theory and dynamics interact. Related interests include quantum groups, operator algebras, quantum-state geometry, quantum dynamics, differential geometry and mathematical methods for physical systems.</p>
+  <div class="academic-tag-list">
+    <span>Mathematical physics</span><span>Theoretical physics</span><span>Noncommutative geometry</span><span>Quantum groups</span><span>Operator algebras</span><span>Quantum dynamics</span><span>Differential geometry</span>
+  </div>
   <div class="academic-actions">
     <a class="academic-button academic-button--primary" href="{{ '/thesis/' | relative_url }}">Read the thesis overview <span aria-hidden="true">→</span></a>
     <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Full academic CV <span aria-hidden="true">↗</span></a>

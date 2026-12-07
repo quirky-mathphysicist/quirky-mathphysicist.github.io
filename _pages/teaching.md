@@ -28,9 +28,6 @@ nav_order: 3
         </div>
         <h3>{{ module.title }}</h3>
         <p>{{ module.description }}</p>
-        {% if module.source_url %}
-          <a class="academic-module-source" href="{{ module.source_url }}" target="_blank" rel="noopener">Swansea course information <span aria-hidden="true">↗</span></a>
-        {% endif %}
       </article>
     {% endfor %}
   </div>
@@ -53,29 +50,33 @@ nav_order: 3
   <div class="academic-project-heading">
     <span class="academic-project-index">SALT</span>
     <div>
-      <p class="academic-eyebrow">Teaching presentation · Swansea University · 2026</p>
-      <h2>Swansea Academy of Learning and Teaching</h2>
+      <p class="academic-eyebrow">SALT Final 2026 · Teaching presentation</p>
+      <h2>Student Engagement through Active Learning and Teaching</h2>
     </div>
   </div>
-  <p>The Swansea Academy of Learning and Teaching (SALT) supports the enhancement of learning and teaching across the University through resources, professional development and opportunities to share effective practice. Its annual learning and teaching conference brings colleagues together to present ideas, discuss student learning and exchange approaches to teaching.</p>
-  <p>My 2026 contribution is recorded here as a teaching presentation. I have not added a title or abstract that has not been supplied. You can read more about <a href="https://www.swansea.ac.uk/teaching-excellence/a-pinch-of-salt/podcast-38/" target="_blank" rel="noopener">contributing to the SALT conference</a> and the University's <a href="https://www.swansea.ac.uk/teaching-excellence/learning-and-teaching-conference-2024/" target="_blank" rel="noopener">annual learning and teaching conference</a>.</p>
-  {% assign salt_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/teaching-talks/SALT-Swansea-2026/'" | sort: "path" %}
+  <p><strong>Presentation:</strong> <em>Demystifying the “Scariest Subject”: Collaborative Strategies for Cross-Disciplinary Mathematics</em>.</p>
+  <p>The presentation explores ways to reduce mathematics anxiety and make abstract material more approachable through collaborative problem-solving, visual explanation, familiar contexts and an inclusive classroom culture. Examples connect mathematics with physical systems and applications across engineering, biology, arts and local settings, showing how active learning can make mathematical ideas more relevant to students from different disciplines.</p>
+  {% assign salt_pdfs = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/teaching-talks/SALT-Swansea-2026/'" | sort: "path" %}
+  {% assign salt_pptx = site.static_files | where_exp: "file", "file.extname == '.pptx' and file.path contains 'assets/pdf/teaching-talks/SALT-Swansea-2026/'" | sort: "path" %}
+  {% assign salt_files = salt_pdfs | concat: salt_pptx | sort: "path" %}
   {% if salt_files.size > 0 %}
     <div class="academic-resource-list">
       {% for file in salt_files %}
-        <a href="{{ file.path | relative_url }}"><span>PDF</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
+        <a href="{{ file.path | relative_url }}"><span>{{ file.extname | remove_first: '.' | upcase }}</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
       {% endfor %}
     </div>
-    <div class="academic-document-frame">
-      <iframe src="{{ salt_files.first.path | relative_url }}" title="SALT Swansea 2026 teaching presentation PDF" loading="lazy"></iframe>
-    </div>
+    {% if salt_pdfs.size > 0 %}
+      <div class="academic-document-frame">
+        <iframe src="{{ salt_pdfs.first.path | relative_url }}" title="SALT Final 2026 presentation PDF" loading="lazy"></iframe>
+      </div>
+    {% endif %}
   {% else %}
     <div class="academic-upload-panel">
       <span class="academic-upload-panel__icon">＋</span>
       <div>
-        <strong>PDF upload area for the 2026 SALT presentation</strong>
+        <strong>Presentation files</strong>
         <code>assets/pdf/teaching-talks/SALT-Swansea-2026/</code>
-        <p>Upload the slides or handout as a PDF in this folder. The file link and embedded preview will appear here after the next deployment.</p>
+        <p>Upload the PowerPoint and/or a PDF export here. The page will list the files and embed the PDF preview when one is available.</p>
       </div>
     </div>
   {% endif %}

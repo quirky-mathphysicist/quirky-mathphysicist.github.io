@@ -1110,3 +1110,56 @@ body pre {
     transition: none !important;
   }
 }
+
+
+/* Noncommutative differential inset, paired with the retained Bloch-ball graphic. */
+.physics-nc-figure {
+  background: rgba(5, 17, 23, 0.22);
+  border: 1px solid rgba(151, 205, 195, 0.18);
+  border-radius: 8px;
+  margin-top: 1rem;
+  padding: 0.45rem 0.65rem 0.55rem;
+}
+
+.physics-nc-figure svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  width: 100%;
+}
+
+.physics-nc-figure__formula {
+  color: #f2c58d;
+  font-family: "DM Mono", monospace;
+  font-size: 0.74rem;
+  letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.physics-nc-figure__caption {
+  color: #9fbdb7;
+  font-family: "DM Mono", monospace;
+  font-size: 0.57rem;
+  letter-spacing: 0.06em;
+  margin-top: 0.25rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.academic-research-direction {
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 8px;
+  margin: 1.25rem 0;
+  padding: 1.25rem 1.4rem;
+}
+
+.academic-research-direction h2 {
+  margin-top: 0.3rem;
+}
+
+.academic-research-direction p:last-child {
+  margin-bottom: 0;
+}
