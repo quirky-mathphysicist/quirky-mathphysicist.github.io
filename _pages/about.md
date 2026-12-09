@@ -153,7 +153,7 @@ latest_posts:
     <h2>Open to related questions in mathematical physics</h2>
   </div>
   <div>
-    <p>My present research profile is centred on noncommutative geometry and Hopf-algebraic dynamics. My broader interests include quantum information and quantum dynamics, especially the geometry of quantum states, density matrices and entropy, as well as mathematical descriptions of quantum evolution. For doctoral research, I am open to a range of questions across mathematical and theoretical physics, particularly where algebraic, geometric or operator-theoretic methods clarify physical problems.</p>
+    <p>My present research profile is centred on noncommutative geometry and Hopf-algebraic dynamics. My broader interests include quantum information and quantum dynamics, especially the geometry of quantum states, density matrices and entropy. The differential-geometric tools underlying my work—including differential calculi, bimodules, metrics, connections and geometric flows—also motivate an interest in the geometry of spacetime and in algebraic or complex-geometric approaches to fundamental physics. I would like to explore how these mathematical ideas might be developed or adapted in such settings through doctoral research. These are prospective directions rather than areas in which I claim prior research experience.</p>
     <div class="academic-link-list">
       <a href="{{ '/teaching/' | relative_url }}">Teaching and modules <span>↗</span></a>
       <a href="{{ '/talks/' | relative_url }}">Research talks <span>↗</span></a>
