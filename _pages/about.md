@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Mathematical Physics · Noncommutative Geometry · Hopf Algebras
+subtitle: Mathematical Physics · Noncommutative Geometry · Hopf Algebras · Quantum Information · Quantum Dynamics
 selected_papers: false
 social: false
 announcements:
@@ -13,15 +13,15 @@ latest_posts:
 
 <section class="academic-hero">
   <div class="academic-hero__topline">
-    <span class="academic-kicker">Mathematics · Noncommutative geometry · Hopf algebras</span>
+    <span class="academic-kicker">Mathematical Physics · Noncommutative Geometry · Hopf Algebras · Quantum Information · Quantum Dynamics</span>
     <span class="academic-location">Swansea · Wales, UK</span>
   </div>
   <div class="academic-hero__grid">
     <div class="academic-hero__main">
       <p class="academic-eyebrow">Academic profile</p>
       <h1>Manab <span>Mukherjee</span></h1>
-      <p class="academic-lede">I work at the interface of mathematics and theoretical physics, with particular interests in noncommutative geometry and algebraic approaches to dynamics.</p>
-      <p class="academic-intro">My MSc by Research studied Morse-type dynamics in noncommutative geometry through finite-group differential calculi, bimodules, matrix flows and quantum-state geometry. Building on this background, I am exploring how vector-field-generated quantum flows can be formulated on Hopf algebras equipped with left-covariant differential calculi. A gradient vector field recovers a Morse-type flow as a special case.</p>
+      <p class="academic-lede">My interests lie across mathematical and theoretical physics, with a core focus on noncommutative geometry, Hopf algebras and algebraic approaches to quantum dynamics. I am also interested in broader questions in quantum information and the geometry of quantum states.</p>
+      <p class="academic-intro">My MSc by Research studied Morse-type dynamics in noncommutative geometry through finite-group differential calculi, bimodules, matrix flows and quantum-state geometry. Building on this background, I am exploring how vector-field-generated quantum flows can be formulated on Hopf algebras equipped with left-covariant differential calculi. A gradient vector field recovers a Morse-type flow as a special case. The thesis work on density matrices, the Bloch ball and entropy also provides a natural connection to quantum information.</p>
       <div class="academic-actions">
         <a class="academic-button academic-button--primary" href="{{ '/research/' | relative_url }}">Explore research</a>
         <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV%20(2).pdf' | relative_url }}">Download CV <span aria-hidden="true">↗</span></a>
@@ -97,7 +97,7 @@ latest_posts:
             <text x="224" y="67">directions</text>
           </g>
         </svg>
-        <div class="physics-nc-figure__formula">d f = Σ (Rₐ(f) − f)eₐ</div>
+        <div class="physics-nc-figure__formula">\(\displaystyle df = \sum_{a\in\mathcal{C}}\bigl(R_a(f)-f\bigr)e_a\)</div>
         <div class="physics-nc-figure__caption">A finite-group example of a noncommutative differential</div>
       </div>
       <div class="academic-aside-rule"></div>
@@ -106,8 +106,8 @@ latest_posts:
   </div>
   <div class="academic-hero__footer">
     <span>Mathematical physics</span>
-    <span>Quantum structures</span>
-    <span>Geometric and algebraic methods</span>
+    <span>Quantum information</span>
+    <span>Quantum dynamics</span>
   </div>
 </section>
 
@@ -139,8 +139,10 @@ latest_posts:
     <h2>Linear evolution, nonlinear state geometry</h2>
     <p>A finite-dimensional flow can be solved at the level of amplitudes and then interpreted geometrically after normalisation.</p>
   </div>
-  <div class="academic-equation-band__formula" aria-label="rho of t equals e of t e dagger of t divided by the trace of e of t e dagger of t">
-    ρ(t) = ee† / Tr(ee†)
+  <div class="academic-equation-band__formula" aria-label="rho of t equals e of t times the adjoint of e of t, divided by the trace of that product">
+    \[
+    \rho(t)=\frac{e(t)e(t)^\dagger}{\operatorname{Tr}\!\left(e(t)e(t)^\dagger\right)}
+    \]
     <span>positive · trace one · state space</span>
   </div>
 </section>
@@ -151,7 +153,7 @@ latest_posts:
     <h2>Open to related questions in mathematical physics</h2>
   </div>
   <div>
-    <p>My present research profile is centred on noncommutative geometry and Hopf-algebraic dynamics. For doctoral research, I am open to closely related questions in mathematical and theoretical physics, particularly where algebraic and geometric methods clarify dynamical problems.</p>
+    <p>My present research profile is centred on noncommutative geometry and Hopf-algebraic dynamics. My broader interests include quantum information and quantum dynamics, especially the geometry of quantum states, density matrices and entropy, as well as mathematical descriptions of quantum evolution. For doctoral research, I am open to a range of questions across mathematical and theoretical physics, particularly where algebraic, geometric or operator-theoretic methods clarify physical problems.</p>
     <div class="academic-link-list">
       <a href="{{ '/teaching/' | relative_url }}">Teaching and modules <span>↗</span></a>
       <a href="{{ '/talks/' | relative_url }}">Research talks <span>↗</span></a>
