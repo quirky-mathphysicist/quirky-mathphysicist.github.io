@@ -10,7 +10,7 @@ nav_order: 6
 <div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Curriculum vitae</p>
   <h1>Manab Mukherjee</h1>
-  <p class="academic-lede">Mathematics · Mathematical Physics · Theoretical Physics</p>
+  <p class="academic-lede">Mathematical Physics · Theoretical Physics · Noncommutative Geometry · Hopf Algebras · Quantum Information · Quantum Dynamics</p>
   <div class="academic-actions">
     <a class="academic-button academic-button--primary" href="{{ '/assets/pdf/Academic_CV%20(2).pdf' | relative_url }}">Download full CV <span aria-hidden="true">↓</span></a>
     <a class="academic-button academic-button--secondary" href="mailto:manab.mukherjee@swansea.ac.uk">Contact</a>
