@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /research/
-description: Research in mathematical physics, noncommutative geometry, quantum dynamics and operator-algebraic methods.
+description: MSc thesis research in noncommutative geometry and developing work on quantum flows on Hopf algebras.
 nav: true
 nav_order: 1
 ---
@@ -10,7 +10,7 @@ nav_order: 1
 <div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Research profile</p>
   <h1>Geometry, algebra and dynamics in mathematical physics</h1>
-  <p class="academic-lede">My research background is in noncommutative geometry and Morse-type dynamics. My current interests extend to quantum flows on Hopf algebras and completely positive maps, with a broader interest in mathematical structures that illuminate questions in quantum and theoretical physics.</p>
+  <p class="academic-lede">My research profile has two connected strands: my MSc by Research on Morse-type dynamics in noncommutative geometry, and developing work on vector-field-generated quantum flows for Hopf algebras equipped with left-covariant differential calculi.</p>
 </div>
 
 <section class="academic-content-section">
@@ -76,22 +76,15 @@ nav_order: 1
   <p>The broader mathematical questions concern the relationship between algebraic differential geometry, vector fields and the evolution they generate.</p>
 </section>
 
-<section class="academic-content-section">
-  <p class="academic-eyebrow">Current and developing directions</p>
-  <h2>Completely positive maps and the KSGNS construction</h2>
-  <p>A second direction is to extend the description of a time-dependent state beyond maps taking values in scalar-valued functions of time. A moving state can be viewed as a completely positive map from an algebra A to C∞(ℝ). The KSGNS construction gives a way to generalise this to a completely positive map φ: A → B, represented using a bimodule built from A ⊗ B.</p>
-  <p>The associated bimodule connections can be classified. The challenge is to find a useful reformulation of the evolution problem in which these connections lead to tractable equations, while retaining the simpler real-vector-field picture available for scalar time evolution. This brings together completely positive maps, bimodule geometry and dynamical systems.</p>
-</section>
-
 <section class="academic-content-section academic-content-section--last">
-  <p class="academic-eyebrow">Broader research interests</p>
-  <h2>Open to related areas of mathematical and theoretical physics</h2>
-  <p>These projects are current directions rather than limits on the questions I would like to pursue. I am open to PhD research across mathematical physics and theoretical physics, particularly where geometry, algebra, operator theory and dynamics interact. Related interests include quantum groups, operator algebras, quantum-state geometry, quantum dynamics, differential geometry and mathematical methods for physical systems.</p>
+  <p class="academic-eyebrow">Research outlook</p>
+  <h2>Connected questions in mathematical and theoretical physics</h2>
+  <p>The thesis and Hopf-algebra direction are the focus of this profile. I am open to doctoral research in closely related areas of mathematical and theoretical physics, especially where noncommutative geometry, algebraic structures and dynamics meet.</p>
   <div class="academic-tag-list">
-    <span>Mathematical physics</span><span>Theoretical physics</span><span>Noncommutative geometry</span><span>Quantum groups</span><span>Operator algebras</span><span>Quantum dynamics</span><span>Differential geometry</span>
+    <span>Noncommutative geometry</span><span>Hopf algebras</span><span>Left-covariant calculi</span><span>Quantum flows</span><span>Morse-type dynamics</span><span>Mathematical physics</span>
   </div>
   <div class="academic-actions">
     <a class="academic-button academic-button--primary" href="{{ '/thesis/' | relative_url }}">Read the thesis overview <span aria-hidden="true">→</span></a>
-    <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV.pdf' | relative_url }}">Full academic CV <span aria-hidden="true">↗</span></a>
+    <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV%20(2).pdf' | relative_url }}">Full academic CV <span aria-hidden="true">↗</span></a>
   </div>
 </section>
