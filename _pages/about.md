@@ -20,7 +20,7 @@ latest_posts:
     <div class="academic-hero__main">
       <p class="academic-eyebrow">Academic profile</p>
       <h1>Manab <span>Mukherjee</span></h1>
-      <p class="academic-lede">My interests lie across mathematical and theoretical physics, centred on noncommutative geometry, Hopf algebras and algebraic approaches to quantum dynamics. I am also drawn to quantum information and the geometry of quantum states, as well as geometric approaches to spacetime and the interplay between noncommutative and complex geometry.</p>
+      <p class="academic-lede">My interests lie across mathematical and theoretical physics, particularly quantum dynamics, quantum information and the geometry of quantum states, as well as geometric approaches to spacetime and the interplay between noncommutative and complex geometry.</p>
       <p class="academic-intro">My MSc by Research studied Morse-type dynamics in noncommutative geometry through finite-group differential calculi, bimodules, matrix flows and quantum-state geometry. Building on this background, I am exploring how vector-field-generated quantum flows can be formulated on Hopf algebras equipped with left-covariant differential calculi. A gradient vector field recovers a Morse-type flow as a special case. The thesis work on density matrices, the Bloch ball and entropy also provides a natural connection to quantum information.</p>
       <div class="academic-actions">
         <a class="academic-button academic-button--primary" href="{{ '/research/' | relative_url }}">Explore research</a>
@@ -114,7 +114,7 @@ latest_posts:
 <section class="academic-section">
   <div class="academic-section__heading">
     <p class="academic-eyebrow">Research directions</p>
-    <h2>From thesis foundations to Hopf-algebraic flows</h2>
+    <h2>Research directions</h2>
     <p class="academic-muted">My research profile currently has two connected strands: a completed finite-dimensional study of Morse-type dynamics in noncommutative geometry, and developing work on vector-field flows for Hopf algebras.</p>
   </div>
   <div class="academic-card-grid">
