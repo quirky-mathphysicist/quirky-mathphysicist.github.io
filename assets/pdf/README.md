@@ -4,21 +4,22 @@ This folder contains public PDF documents linked from the academic website.
 
 ## Current academic CV
 
-The live website uses **`Academic_CV (2).pdf`** as its single current CV:
-- Homepage download link
-- CV page download link and embedded preview
-- Research page CV link
+The live website uses **`Academic_CV (2).pdf`** as its single current CV. It is linked from
+the homepage, CV page and research page.
 
-Keep this exact filename, including the space and parentheses. The website links to this fixed path, so you do not need to edit any Markdown page when the CV changes.
+Keep this exact filename, including the space and parentheses. The website uses this fixed
+path, so you do not need to edit any Markdown page when the CV changes.
 
 ### Replace the CV with a corrected version
 
-1. Open this folder in the GitHub repository: [`assets/pdf/`](https://github.com/quirky-mathphysicist/quirky-mathphysicist.github.io/tree/main/assets/pdf).
-2. Delete the existing `Academic_CV (2).pdf` and commit that deletion.
-3. Choose **Add file → Upload files**, upload the corrected PDF, and make sure its filename is exactly **`Academic_CV (2).pdf`**.
-4. Commit the upload to `main`. The homepage, CV page and research page will then use the new PDF automatically after GitHub Pages deploys.
+1. Open the [PDF folder in GitHub](https://github.com/quirky-mathphysicist/quirky-mathphysicist.github.io/tree/main/assets/pdf).
+2. Delete `Academic_CV (2).pdf` and commit the deletion.
+3. Select **Add file → Upload files** and upload your corrected PDF.
+4. Name it exactly `Academic_CV (2).pdf`, including the space and parentheses, then commit it to `main`.
 
-Do not leave older numbered CV copies in this folder. Keep one current CV file only. If the PDF is renamed, the website links will need to be updated.
+After GitHub Pages deploys, the homepage, CV page and research page will use the new file.
+Do not leave older numbered CV copies in this folder. Keep one current CV only. If you rename
+the file, the website links will need to be updated.
 
 ## Other documents
 
@@ -28,6 +29,8 @@ Do not leave older numbered CV copies in this folder. Keep one current CV file o
 - `talks/` — research talk slides, conference presentations and posters.
 - `thesis/` — the final MSc by Research thesis PDF.
 
-The Teaching, Talks and Thesis pages automatically list PDFs from their respective subfolders. You do not need to edit those pages every time you add a PDF.
+The Teaching, Talks and Thesis pages automatically list PDFs from their respective subfolders.
+You do not need to edit those pages every time you add a PDF.
 
-The repository is public. Upload only files you are permitted to distribute publicly. Check publisher, funder and university rules before uploading manuscripts or thesis documents.
+The repository is public. Upload only files you are permitted to distribute publicly. Check
+publisher, funder and university rules before uploading manuscripts or thesis documents.
