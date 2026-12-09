@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /research/
-description: MSc thesis research in noncommutative geometry and developing work on quantum flows on Hopf algebras.
+description: Research in noncommutative geometry and Hopf-algebraic quantum flows, with broader interests in quantum information and quantum dynamics.
 nav: true
 nav_order: 1
 ---
@@ -10,7 +10,7 @@ nav_order: 1
 <div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Research profile</p>
   <h1>Geometry, algebra and dynamics in mathematical physics</h1>
-  <p class="academic-lede">My research profile has two connected strands: my MSc by Research on Morse-type dynamics in noncommutative geometry, and developing work on vector-field-generated quantum flows for Hopf algebras equipped with left-covariant differential calculi.</p>
+  <p class="academic-lede">My current work has two connected strands: my MSc by Research on Morse-type dynamics in noncommutative geometry, and developing work on vector-field-generated quantum flows for Hopf algebras equipped with left-covariant differential calculi. More broadly, I am interested in quantum information and quantum dynamics, including the geometry of quantum states and mathematical descriptions of their evolution.</p>
 </div>
 
 <section class="academic-content-section">
@@ -41,9 +41,13 @@ nav_order: 1
   <h2>Gradient flows, matrix exponentials and Jordan structure</h2>
   <p>A metric on one-forms induces a gradient-like vector field. The thesis studies two related flow constructions. The inner-product-preserving (unitary) flow retains a conservation property, but the associated height function need not decrease monotonically as it does in classical negative gradient flow; oscillatory behaviour can occur. Removing the divergence contribution gives a non-unitary flow whose norm is generally not conserved.</p>
   <p>For finite groups, the non-unitary evolution can be written as a finite-dimensional linear system:</p>
-  <div class="academic-equation-panel">
-    <span class="academic-equation">ṁ(t) = −A m(t)</span>
-    <span class="academic-equation">m(t) = e<sup>−At</sup> m(0)</span>
+  <div class="academic-equation-panel academic-equation-panel--display">
+    \[
+    \begin{aligned}
+    \dot{m}(t) &= -A\,m(t),\\
+    m(t) &= e^{-At}m(0).
+    \end{aligned}
+    \]
   </div>
   <p>This converts questions about long-time behaviour into questions about the spectrum and Jordan form of A. In the ℤ₆ example, a particular height function produces complex-conjugate eigenvalue pairs and a transition between oscillatory regimes. In the S₃ analysis, the characteristic polynomial can be expressed in terms of real quantities; the repeated zero eigenvalue can nevertheless have a non-trivial Jordan block. The Jordan structure matters because it introduces polynomial factors in time as well as exponential factors.</p>
   <p>These examples show why eigenvalues alone are not always enough: algebraic and geometric multiplicities, eigenspaces and generalised eigenvectors affect the evolution of the normalised state.</p>
@@ -53,10 +57,12 @@ nav_order: 1
   <p class="academic-eyebrow">03 · Quantum-state geometry</p>
   <h2>Matrix algebras, density matrices and the Bloch ball</h2>
   <p>The framework is extended to the algebra of two-by-two complex matrices. In this setting, a non-zero evolving matrix e(t) determines a positive trace-one matrix through</p>
-  <div class="academic-equation-panel">
-    <span class="academic-equation">ρ(t) = e(t)e(t)† / Tr(e(t)e(t)†)</span>
+  <div class="academic-equation-panel academic-equation-panel--display">
+    \[
+    \rho(t)=\frac{e(t)e(t)^\dagger}{\operatorname{Tr}\!\left(e(t)e(t)^\dagger\right)}
+    \]
   </div>
-  <p>This is a density-matrix form, so the state can be represented as a point in the Bloch ball. The spectral sectors of the underlying matrix flow determine distinguished limiting states. In the exponential sectors studied, the limiting density matrices lie in the interior of the Bloch ball under the non-vanishing conditions derived in the thesis. In the purely Jordan sector, the normalised state approaches the maximally mixed state I/2 at both temporal ends, and its von Neumann entropy approaches one bit.</p>
+  <p>This is a density-matrix form, so the state can be represented as a point in the Bloch ball. This brings the thesis into direct contact with themes in quantum information: the geometry of quantum states and the use of von Neumann entropy to describe mixedness. The spectral sectors of the underlying matrix flow determine distinguished limiting states. In the exponential sectors studied, the limiting density matrices lie in the interior of the Bloch ball under the non-vanishing conditions derived in the thesis. In the purely Jordan sector, the normalised state approaches the maximally mixed state I/2 at both temporal ends, and its von Neumann entropy approaches one bit.</p>
   <p>The thesis discusses formal parallels with trace-normalised non-Hermitian quantum dynamics. These are mathematical correspondences, not a claim that the constructed flow is a general open-quantum-system model: no general completely positive, trace-preserving or Lindblad representation is established.</p>
 </section>
 
@@ -79,9 +85,9 @@ nav_order: 1
 <section class="academic-content-section academic-content-section--last">
   <p class="academic-eyebrow">Research outlook</p>
   <h2>Connected questions in mathematical and theoretical physics</h2>
-  <p>The thesis and Hopf-algebra direction are the focus of this profile. I am open to doctoral research in closely related areas of mathematical and theoretical physics, especially where noncommutative geometry, algebraic structures and dynamics meet.</p>
+  <p>The thesis and Hopf-algebra direction are the specific research strands presented here. My broader interests also include quantum information and quantum dynamics, particularly the geometry of quantum states, density matrices, entropy and mathematical descriptions of quantum evolution. For doctoral research, I am open to a range of questions across mathematical and theoretical physics, including projects that connect these topics with other algebraic, geometric or operator-theoretic methods.</p>
   <div class="academic-tag-list">
-    <span>Noncommutative geometry</span><span>Hopf algebras</span><span>Left-covariant calculi</span><span>Quantum flows</span><span>Morse-type dynamics</span><span>Mathematical physics</span>
+    <span>Noncommutative geometry</span><span>Hopf algebras</span><span>Left-covariant calculi</span><span>Quantum dynamics</span><span>Quantum information</span><span>Quantum-state geometry</span><span>Morse-type dynamics</span><span>Mathematical physics</span><span>Theoretical physics</span>
   </div>
   <div class="academic-actions">
     <a class="academic-button academic-button--primary" href="{{ '/thesis/' | relative_url }}">Read the thesis overview <span aria-hidden="true">→</span></a>
