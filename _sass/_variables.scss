@@ -986,6 +986,32 @@ body pre {
   padding: 1rem 1.25rem;
 }
 
+/* Display maths is typeset by MathJax rather than approximated with text glyphs. */
+.academic-equation-panel--display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.academic-equation-panel--display mjx-container[display="true"] {
+  margin: 0.25rem auto !important;
+}
+
+.academic-equation-band__formula mjx-container[display="true"] {
+  color: currentColor;
+  margin: 0 auto 0.55rem !important;
+  max-width: 100%;
+}
+
+.physics-nc-figure__formula {
+  line-height: 1.55;
+}
+
+.physics-nc-figure__formula mjx-container {
+  font-size: 1.08em;
+}
+
 .academic-equation {
   color: var(--global-theme-color);
   font-family: "DM Mono", monospace;
