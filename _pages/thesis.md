@@ -40,9 +40,13 @@ nav_order: 5
   <h2>Conservation, oscillation and non-unitary evolution</h2>
   <p>The thesis compares two flow constructions. The inner-product-preserving, or “unitary”, flow retains a conservation property, but the height function is not guaranteed to decrease monotonically. In the finite examples it can exhibit oscillatory behaviour. A related non-unitary flow is obtained by removing the divergence contribution; its norm is generally not conserved, so the evolving vector must be normalised when interpreting it as a state.</p>
   <p>For finite groups the non-unitary equation becomes a linear system:</p>
-  <div class="academic-equation-panel">
-    <span class="academic-equation">ṁ(t) = −A m(t)</span>
-    <span class="academic-equation">m(t) = e<sup>−At</sup>m(0)</span>
+  <div class="academic-equation-panel academic-equation-panel--display">
+    \[
+    \begin{aligned}
+    \dot{m}(t) &= -A\,m(t),\\
+    m(t) &= e^{-At}m(0).
+    \end{aligned}
+    \]
   </div>
   <p>This makes the spectrum and Jordan form of A central to the dynamics. The ℤ₆ example includes complex-conjugate eigenvalue pairs, which account for oscillatory regimes. In the S₃ example, the characteristic polynomial can be written in terms of real expressions; a repeated zero eigenvalue can still have a non-trivial Jordan block. Such a block contributes polynomial factors in time, so the asymptotics depend on more than the eigenvalues alone.</p>
 </section>
@@ -59,8 +63,10 @@ nav_order: 5
   <p class="academic-eyebrow">04 · Mathematical physics</p>
   <h2>M₂(ℂ), density matrices and the Bloch ball</h2>
   <p>The framework is extended from functions on finite groups to the two-by-two matrix algebra M₂(ℂ). In a matrix representation, an evolving non-zero matrix e(t) determines a positive, trace-one density matrix by</p>
-  <div class="academic-equation-panel">
-    <span class="academic-equation">ρ(t) = e(t)e(t)† / Tr(e(t)e(t)†)</span>
+  <div class="academic-equation-panel academic-equation-panel--display">
+    \[
+    \rho(t)=\frac{e(t)e(t)^\dagger}{\operatorname{Tr}\!\left(e(t)e(t)^\dagger\right)}
+    \]
   </div>
   <p>Such states can be represented as points in the Bloch ball. The exponential sectors of the matrix flow determine distinguished limiting density matrices in the interior of the ball, under the non-vanishing conditions derived in the thesis. In the Jordan sector studied, the normalised state tends to the maximally mixed state I/2 at both ends of time. The associated von Neumann entropy tends to one bit.</p>
   <p>This gives a geometric interpretation of the spectral and Jordan structure: eigendirections select limiting states, while the nilpotent Jordan contribution can drive the normalised state towards the centre of the Bloch ball. The thesis discusses the formal relationship with trace-normalised non-Hermitian quantum dynamics, while being careful not to identify the construction with general decoherence, thermalisation or a completely positive trace-preserving quantum channel.</p>
