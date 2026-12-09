@@ -20,7 +20,7 @@ latest_posts:
     <div class="academic-hero__main">
       <p class="academic-eyebrow">Academic profile</p>
       <h1>Manab <span>Mukherjee</span></h1>
-      <p class="academic-lede">My interests lie across mathematical and theoretical physics, with a core focus on noncommutative geometry, Hopf algebras and algebraic approaches to quantum dynamics. I am also interested in broader questions in quantum information and the geometry of quantum states.</p>
+      <p class="academic-lede">My interests lie across mathematical and theoretical physics, centred on noncommutative geometry, Hopf algebras and algebraic approaches to quantum dynamics. I am also drawn to quantum information and the geometry of quantum states, as well as geometric approaches to spacetime and the interplay between noncommutative and complex geometry.</p>
       <p class="academic-intro">My MSc by Research studied Morse-type dynamics in noncommutative geometry through finite-group differential calculi, bimodules, matrix flows and quantum-state geometry. Building on this background, I am exploring how vector-field-generated quantum flows can be formulated on Hopf algebras equipped with left-covariant differential calculi. A gradient vector field recovers a Morse-type flow as a special case. The thesis work on density matrices, the Bloch ball and entropy also provides a natural connection to quantum information.</p>
       <div class="academic-actions">
         <a class="academic-button academic-button--primary" href="{{ '/research/' | relative_url }}">Explore research</a>
@@ -150,10 +150,10 @@ latest_posts:
 <section class="academic-section academic-section--split">
   <div>
     <p class="academic-eyebrow">Research outlook</p>
-    <h2>Open to related questions in mathematical physics</h2>
+    <h2>Wider interests in mathematical physics</h2>
   </div>
   <div>
-    <p>My present research profile is centred on noncommutative geometry and Hopf-algebraic dynamics. My broader interests include quantum information and quantum dynamics, especially the geometry of quantum states, density matrices and entropy. The differential-geometric tools underlying my work—including differential calculi, bimodules, metrics, connections and geometric flows—also motivate an interest in the geometry of spacetime and in algebraic or complex-geometric approaches to fundamental physics. I would like to explore how these mathematical ideas might be developed or adapted in such settings through doctoral research. These are prospective directions rather than areas in which I claim prior research experience.</p>
+    <p>My current work centres on noncommutative geometry and Hopf-algebraic dynamics. I am also interested in how differential-geometric and algebraic structures can inform questions about spacetime, curvature and quantum geometry, particularly where classical geometric ideas meet noncommutative or deformed spacetime models. The tools I have worked with—including differential calculi, bimodules, metrics, connections and geometric flows—provide mathematical points of contact with these questions. I am drawn as well to complex-geometric approaches to mathematical physics, including the structures underlying twistor theory, and to the possibility of relating such approaches to noncommutative geometry and Hopf-algebraic symmetry. These are directions I would like to understand and explore alongside my continuing interests in quantum information, quantum-state geometry and quantum dynamics.</p>
     <div class="academic-link-list">
       <a href="{{ '/teaching/' | relative_url }}">Teaching and modules <span>↗</span></a>
       <a href="{{ '/talks/' | relative_url }}">Research talks <span>↗</span></a>
