@@ -2,24 +2,18 @@
 layout: page
 title: Publications
 permalink: /publications/
-description: Research papers and preprints by Manab Mukherjee.
-nav: true
+description: Research publications and preprints, when available.
+nav: false
 nav_order: 2
 ---
 
 <div class="academic-page-intro">
   <p class="academic-eyebrow">Research output</p>
   <h1>Publications and preprints</h1>
-  <p class="academic-lede">A bibliography of papers, preprints and other research outputs. Entries are maintained in BibTeX so that titles, author lists, abstracts and links remain consistent.</p>
+  <p class="academic-lede">Research papers and preprints will be listed here when available.</p>
 </div>
 
-<div class="academic-note">
-  <strong>Adding a paper</strong>
-  <p>Add a verified BibTeX record to <code>_bibliography/papers.bib</code>. You can include its DOI, arXiv identifier, abstract, and a PDF link for a version you are permitted to share. The list below updates automatically when the site rebuilds.</p>
-</div>
-
-<!-- The list is generated from _bibliography/papers.bib by Jekyll-Scholar. -->
-{% include bib_search.liquid %}
-<div class="publications academic-publication-list">
-  {% bibliography %}
-</div>
+<section class="academic-content-section academic-content-section--last">
+  <h2>Research overview</h2>
+  <p>For completed thesis work and developing research directions, see the <a href="{{ '/research/' | relative_url }}">Research page</a> and the <a href="{{ '/thesis/' | relative_url }}">MSc by Research thesis</a>.</p>
+</section>

@@ -26,9 +26,9 @@ nav_order: 5
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">01 · Finite noncommutative spaces</p>
-  <h2>Group algebras and discrete differential geometry</h2>
-  <p>A central setting is the algebra of complex-valued functions on a finite group G. A left-covariant differential calculus is encoded by a choice of allowed group directions, which can be visualised through a directed Cayley graph. The calculus supplies analogues of one-forms and vector fields, while a metric on one-forms provides the pairing needed to define a gradient.</p>
+  <p class="academic-eyebrow">01 · Finite-group geometry</p>
+  <h2>Function algebras and discrete differential geometry</h2>
+  <p>A central setting is the algebra \(C(G)\) of complex-valued functions on a finite group \(G\), with pointwise multiplication. This function algebra is commutative, even when \(G\) is non-abelian. The differential calculus can nevertheless have noncommutative bimodule relations, such as \(e_a f=R_a(f)e_a\). A left-covariant calculus is encoded by a choice of allowed group directions, visualised through a directed Cayley graph. It supplies analogues of one-forms and vector fields, while a metric on one-forms gives the pairing needed to define a gradient.</p>
   <p>The thesis works through examples based on the cyclic group ℤ₆ and the permutation group S₃. These examples let the differential-geometric construction be expressed in concrete coordinates and finite matrices. The contrast between the two groups also makes it possible to examine how the algebraic structure of the underlying finite space affects the resulting dynamics.</p>
   <div class="academic-tag-list">
     <span>ℤ₆</span><span>S₃</span><span>Cayley graphs</span><span>Differential calculi</span><span>Hermitian metrics</span>
@@ -102,5 +102,4 @@ nav_order: 5
       </div>
     </div>
   {% endif %}
-  <p class="academic-muted">Before uploading, check Swansea University's thesis access, embargo and copyright requirements.</p>
 </section>
