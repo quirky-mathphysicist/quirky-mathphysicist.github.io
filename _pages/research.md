@@ -8,14 +8,12 @@ nav_order: 1
 ---
 
 <div class="academic-page-intro academic-page-intro--physics">
-  <p class="academic-eyebrow">Research profile</p>
-  <h1>Geometry, algebra and dynamics in mathematical physics</h1>
+  <h1>Research</h1>
   <p class="academic-lede">My research builds on my completed MSc by Research on Morse-type dynamics in noncommutative geometry and has two developing directions: vector-field-generated quantum flows on Hopf algebras, and KSGNS constructions for completely positive maps with associated module and connection questions. I am also interested in quantum information, quantum dynamics and the geometry of quantum states.</p>
 </div>
 
 <section class="academic-content-section">
   <div class="academic-project-heading">
-    <span class="academic-project-index">01</span>
     <div>
       <p class="academic-eyebrow">MSc by Research · Swansea University · completed 2026</p>
       <h2>Noncommutative Morse theory</h2>
@@ -27,17 +25,16 @@ nav_order: 1
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">01 · Discrete geometry</p>
   <h2>Finite groups, differential calculi and Cayley graphs</h2>
   <p>For a finite group \(G\), the algebra \(C(G)\) of complex-valued functions is commutative under pointwise multiplication, even if \(G\) itself is non-abelian. Nontrivial bimodule relations in the differential calculus, such as \(e_a f=R_a(f)e_a\), introduce the noncommutative differential-geometric structure. Left-covariant calculi can be described using subsets of group elements, with a directed Cayley graph encoding the allowed directions. This makes differential forms, vector fields and metrics explicit.</p>
   <p>The thesis develops examples for the cyclic group ℤ₆ and the symmetric group S₃. These examples provide two small but structurally different settings in which the same flow construction can be calculated and compared.</p>
-  <div class="academic-tag-list">
-    <span>Differential calculi</span><span>Bimodules</span><span>Connections</span><span>Finite-group geometry</span>
-  </div>
+  <figure class="research-figure ">
+  <img src="{{ '/assets/img/research/cayley-z6.svg' | relative_url }}" alt="Directed Cayley graph of the cyclic group of order six with generators plus and minus one" width="460" height="350" loading="lazy" decoding="async">
+  <figcaption>Illustration: the directed Cayley graph of \(\mathbb Z_6\) for the inverse-closed generating set \(\{+1,-1\}\). This is a simple example of the discrete directions encoded by a finite-group calculus.</figcaption>
+</figure>
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">02 · Dynamics and operator theory</p>
   <h2>Gradient flows, matrix exponentials and Jordan structure</h2>
   <p>A metric on one-forms induces a gradient-like vector field. The thesis studies two related flow constructions. The inner-product-preserving (unitary) flow retains a conservation property, but the associated height function need not decrease monotonically as it does in classical negative gradient flow; oscillatory behaviour can occur. Removing the divergence contribution gives a non-unitary flow whose norm is generally not conserved.</p>
   <p>For finite groups, the non-unitary evolution can be written as a finite-dimensional linear system:</p>
@@ -54,7 +51,6 @@ nav_order: 1
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">03 · Quantum-state geometry</p>
   <h2>Matrix algebras, density matrices and the Bloch ball</h2>
   <p>The framework is extended to the algebra of two-by-two complex matrices. In this setting, a non-zero evolving matrix e(t) determines a positive trace-one matrix through</p>
   <div class="academic-equation-panel academic-equation-panel--display">
@@ -63,11 +59,14 @@ nav_order: 1
     \]
   </div>
   <p>This is a density-matrix form, so the state can be represented as a point in the Bloch ball. This brings the thesis into direct contact with themes in quantum information: the geometry of quantum states and the use of von Neumann entropy to describe mixedness. The spectral sectors of the underlying matrix flow determine distinguished limiting states. In the exponential sectors studied, the limiting density matrices lie in the interior of the Bloch ball under the non-vanishing conditions derived in the thesis. In the purely Jordan sector, the normalised state approaches the maximally mixed state I/2 at both temporal ends, and its von Neumann entropy approaches one bit.</p>
+  <figure class="research-figure ">
+  <img src="{{ '/assets/img/research/bloch-ball.svg' | relative_url }}" alt="Bloch ball with coordinate axes, centre and an interior mixed state" width="460" height="350" loading="lazy" decoding="async">
+  <figcaption>The Bloch-ball representation of two-level quantum states. The marked state is an illustrative interior point, not a calculated thesis trajectory.</figcaption>
+</figure>
   <p>The thesis discusses formal parallels with trace-normalised non-Hermitian quantum dynamics. These are mathematical correspondences, not a claim that the constructed flow is a general open-quantum-system model: no general completely positive, trace-preserving or Lindblad representation is established.</p>
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">04 · Geometry at a state</p>
   <h2>GNS spaces, critical states and the noncommutative Hessian</h2>
   <p>A state φ on an algebra gives a Hilbert space through the Gelfand–Naimark–Segal (GNS) construction. The thesis uses this representation to define state-dependent tangent and cotangent spaces, so that geometric information can be evaluated at a state even though there is no ordinary underlying point set.</p>
   <p>A critical state is defined by the vanishing of the differential after restriction to that state. At such a state, the Hessian is constructed from a connection applied to the differential of the height function. The thesis proves that this Hessian is independent of the choice of left connection at a critical state and is quantum symmetric in the sense that its exterior antisymmetrisation vanishes.</p>
@@ -76,15 +75,15 @@ nav_order: 1
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">Developing direction · 01</p>
-  <h2>Quantum flows on Hopf algebras</h2>
+  <p class="academic-eyebrow">Developing work</p>
+  <h2 id="hopf-flows">Quantum flows on Hopf algebras</h2>
   <p>I am exploring how the standard quantum flow generated by a vector field can be formulated for Hopf algebras equipped with left-covariant differential calculi. This asks how a familiar dynamical construction can be carried over to an algebraic setting with quantum-group structure. Taking the vector field to be a gradient recovers a Morse-type flow as a particular case.</p>
   <p>The broader mathematical questions concern the relationship between algebraic differential geometry, vector fields and the evolution they generate.</p>
 </section>
 
 <section class="academic-content-section">
-  <p class="academic-eyebrow">Developing direction · 02</p>
-  <h2>Completely positive maps, KSGNS modules and connections</h2>
+  <p class="academic-eyebrow">Developing work</p>
+  <h2 id="ksgns">Completely positive maps, KSGNS modules and connections</h2>
   <p>Another direction I am investigating is how moving-state constructions might extend from positive functionals to completely positive (CP) maps \(\Phi:A\to B\) between \(C^*\)-algebras. The Kasparov–Stinespring–GNS (KSGNS) construction starts with the algebraic tensor product \(A\odot B\) and the \(B\)-valued sesquilinear form</p>
   <div class="academic-equation-panel academic-equation-panel--display">
     \[
@@ -100,9 +99,6 @@ nav_order: 1
   <h2>Geometry, spacetime and quantum structures</h2>
   <p>Alongside the thesis and developing directions described above, I am interested in geometric approaches to gravity and spacetime, particularly the roles of metrics, connections, curvature and geodesic motion. My work with differential calculi, bimodules, metrics and geometric flows gives me a mathematical starting point for engaging with these ideas and for understanding how they may be formulated in noncommutative or quantum-spacetime settings. The finite-dimensional examples in my thesis are algebraic models; I do not present them as models of physical spacetime or general relativity.</p>
   <p>I am also interested in complex-geometric approaches to mathematical physics, including twistor approaches in which complex and holomorphic structures play a central role in describing spacetime. A question that particularly interests me is whether algebraic differential-geometric tools, such as noncommutative calculi and connections, or symmetries described by Hopf algebras, can be meaningfully related to such geometric frameworks. This is a prospective direction for exploration, not a claim of prior research in twistor theory. These interests sit alongside my broader interests in quantum information, quantum-state geometry and quantum dynamics.</p>
-  <div class="academic-tag-list">
-    <span>Noncommutative geometry</span><span>Hopf algebras</span><span>Left-covariant calculi</span><span>Quantum dynamics</span><span>Quantum information</span><span>Quantum-state geometry</span><span>Completely positive maps</span><span>KSGNS modules</span><span>Spacetime geometry</span><span>Curvature and geodesics</span><span>Complex geometry</span><span>Morse-type dynamics</span><span>Mathematical physics</span><span>Theoretical physics</span>
-  </div>
   <div class="academic-actions">
     <a class="academic-button academic-button--primary" href="{{ '/thesis/' | relative_url }}">Read the thesis overview <span aria-hidden="true">→</span></a>
     <a class="academic-button academic-button--secondary" href="{{ '/assets/pdf/Academic_CV%20(2).pdf' | relative_url }}">Full academic CV <span aria-hidden="true">↗</span></a>

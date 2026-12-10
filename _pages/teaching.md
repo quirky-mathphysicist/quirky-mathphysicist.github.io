@@ -9,14 +9,14 @@ nav_order: 3
 
 <div class="academic-page-intro academic-page-intro--physics">
   <p class="academic-eyebrow">Teaching profile</p>
-  <h1>Mathematics in theory, modelling and application</h1>
+  <h1>Teaching</h1>
   <p class="academic-lede">My teaching and student-support work spans foundational mathematics, abstract algebra, mechanics, optimisation and engineering control. I aim to make the structure behind a method clear, connect equations to applications, and help students develop confidence in solving problems independently.</p>
 </div>
 
 <section class="academic-content-section">
   <p class="academic-eyebrow">Swansea University · 2025–present</p>
   <h2>Learning Demonstrator / Teaching Assistant</h2>
-  <p>I have supported undergraduate teaching across mathematics and engineering-related modules through problem-solving classes, mathematical explanation, assignment support and laboratory teaching. The module summaries below are brief subject guides, not downloadable module handbooks; module codes are retained as recorded in my teaching history.</p>
+  <p>I have supported undergraduate teaching across mathematics and engineering-related modules through problem-solving classes, mathematical explanation, assignment support and laboratory teaching. The modules below give an overview of the subjects I have supported.</p>
 
   <div class="academic-module-grid">
     {% assign module_list = site.data.teaching.modules %}
@@ -62,7 +62,7 @@ nav_order: 3
   {% if salt_files.size > 0 %}
     <div class="academic-resource-list">
       {% for file in salt_files %}
-        <a href="{{ file.path | relative_url }}"><span>{{ file.extname | remove_first: '.' | upcase }}</span>{{ file.name }} <b aria-hidden="true">↓</b></a>
+        <a href="{{ file.path | relative_url }}"><span>{{ file.extname | remove_first: '.' | upcase }}</span>{% if file.name == 'SALT-final-2026.pdf' %}SALT 2026 presentation{% else %}{{ file.name }}{% endif %} <b aria-hidden="true">↓</b></a>
       {% endfor %}
     </div>
     {% if salt_pdfs.size > 0 %}
@@ -71,13 +71,6 @@ nav_order: 3
       </div>
     {% endif %}
   {% else %}
-    <div class="academic-upload-panel">
-      <span class="academic-upload-panel__icon">＋</span>
-      <div>
-        <strong>Presentation files</strong>
-        <code>assets/pdf/teaching-talks/SALT-Swansea-2026/</code>
-        <p>Upload the PowerPoint and/or a PDF export here. The page will list the files and embed the PDF preview when one is available.</p>
-      </div>
-    </div>
+    <p class="academic-muted">Presentation files are currently unavailable.</p>
   {% endif %}
 </section>

@@ -28,7 +28,7 @@ nav_order: 6
 <section class="academic-content-section">
   <p class="academic-eyebrow">Research experience</p>
   <div class="academic-cv-list">
-    <article><span>2024–present</span><div><h2>Swansea University</h2><p>Noncommutative differential geometry, finite-group differential calculi, bimodule connections and Morse-type dynamics. Developing interests include vector-field-generated quantum flows on Hopf algebras with left-covariant differential calculi. Supervisors: Edwin Beggs and Tomasz Brzeziński.</p></div></article>
+    <article><span>2024–present</span><div><h2>Swansea University</h2><p>Noncommutative differential geometry, finite-group differential calculi, bimodule connections and Morse-type dynamics. Developing work includes vector-field-generated quantum flows on Hopf algebras with left-covariant differential calculi, and KSGNS modules and connections for completely positive maps. Supervisors: Edwin Beggs and Tomasz Brzeziński.</p></div></article>
     <article><span>2021–2022</span><div><h2>Aryabhatta Research Institute of Observational Sciences</h2><p>Theoretical and numerical study of relativistic fluid flows around compact objects, including magnetohydrodynamics and accretion discs. Supervisor: Dr Indranil Chattopadhyay.</p></div></article>
     <article><span>2019</span><div><h2>Indian Statistical Institute, Kolkata</h2><p>Quantum transport and structural phase transitions in Sierpiński fractal lattices. Supervisor: Dr Santanu K. Maity.</p></div></article>
   </div>
@@ -50,7 +50,7 @@ nav_order: 6
 
 <section class="academic-content-section academic-content-section--last">
   <p class="academic-eyebrow">Full CV document</p>
-  <h2>Read Academic CV (2) online</h2>
+  <h2>Academic CV (PDF)</h2>
   <p>The full downloadable CV contains the broader academic record and additional earlier experience.</p>
   <div class="academic-document-frame">
     <iframe src="{{ '/assets/pdf/Academic_CV%20(2).pdf' | relative_url }}" title="Manab Mukherjee CV PDF" loading="lazy"></iframe>
