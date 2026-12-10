@@ -21,7 +21,7 @@ nav_order: 6
   <p class="academic-eyebrow">Education</p>
   <div class="academic-cv-list">
     <article><span>2024–2026</span><div><h2>MSc by Research in Mathematics</h2><p>Swansea University · Completed; passed with minor corrections.</p></div></article>
-    <article><span>2018–2021</span><div><h2>MSc in Physics · Solid State Physics</h2><p>Osmania University · First Division with Distinction</p></div></article>
+    <article><span>2018–2021</span><div><h2>MSc in Physics · Solid State Physics</h2><p>Osmania University · First Division</p></div></article>
   </div>
 </section>
 
