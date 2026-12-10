@@ -81,7 +81,7 @@ nav_order: 5
 <section class="academic-content-section academic-content-section--last">
   <p class="academic-eyebrow">Full document</p>
   <h2>Thesis PDF</h2>
-  <p>Upload the final, shareable thesis PDF into <code>assets/pdf/thesis/</code>. All PDFs in that folder will be listed here, and the first one will be shown in the embedded viewer.</p>
+  <p>Read the complete <em>Noncommutative Morse Theory</em> MSc by Research thesis below, or open the PDF using the link provided.</p>
   {% assign thesis_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains 'assets/pdf/thesis/'" | sort: "path" %}
   {% if thesis_files.size > 0 %}
     <div class="academic-resource-list">
