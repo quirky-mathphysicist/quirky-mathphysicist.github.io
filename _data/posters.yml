@@ -1,0 +1,4 @@
+# Poster metadata, keyed by exact PDF filename.
+# To add a description, replace the empty entries map with the structure
+# shown in assets/pdf/posters/README.md.
+entries: {}
