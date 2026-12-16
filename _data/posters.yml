@@ -1,6 +1,5 @@
-# Poster metadata, keyed by exact PDF filename.
-entries:
-  "PHYS POST negative mass.pdf":
+# Poster metadata. Each filename must exactly match an uploaded PDF.
+  - filename: "PHYS POST negative mass.pdf"
     title: "Can Mass Be Negative?"
     authors: "Manab Mukherjee"
     venue: "Department of Physics, Osmania University, Hyderabad"
@@ -14,7 +13,7 @@ entries:
       microcavities. The poster is a literature-based presentation: these experiments
       concern effective-mass behaviour in engineered systems, rather than evidence
       for matter with negative rest mass or gravitational mass.
-  "XRD-OU-Workshop.pdf":
+  - filename: "XRD-OU-Workshop.pdf"
     title: "Materials Characterisation: X-Ray Diffraction (XRD)"
     authors: "Soma Navya, N. Anitha, Ammati Rajesh and Manab Mukherjee"
     event: "Materials Characterisation Workshop"

@@ -6,21 +6,20 @@ The [Posters page](https://quirky-mathphysicist.github.io/posters/) automaticall
 
 ## Add a description and presentation details
 
-Edit [`_data/posters.yml`](https://github.com/quirky-mathphysicist/quirky-mathphysicist.github.io/blob/main/_data/posters.yml). Replace `entries: {}` with a mapping like this (illustrative example; replace all details with your own):
+Edit [`_data/posters.yml`](https://github.com/quirky-mathphysicist/quirky-mathphysicist.github.io/blob/main/_data/posters.yml). Add a list item like this (illustrative example; replace all details with your own):
 
 ```yaml
-entries:
-  "my-research-poster.pdf":
-    title: "Full title of the poster"
-    authors: "Author names"
-    event: "Conference or academic event"
-    venue: "Institution or location"
-    date: "May 2026"
-    description: >-
-      A brief description of the research question, mathematical methods,
-      and main results presented on the poster.
+- filename: "my-research-poster.pdf"
+  title: "Full title of the poster"
+  authors: "Author names"
+  event: "Conference or academic event"
+  venue: "Institution or location"
+  date: "May 2026"
+  description: >-
+    A brief description of the research question, mathematical methods,
+    and main results presented on the poster.
 ```
 
-For additional posters, add further filename keys under the same `entries:` mapping. Each key must exactly match the corresponding uploaded PDF filename, including capitalisation. All metadata fields are optional. Only upload PDFs that you have permission to share publicly.
+For additional posters, add another list item with its own `filename` and metadata. Each filename must exactly match the corresponding uploaded PDF filename, including capitalisation. All metadata fields are optional. Only upload PDFs that you have permission to share publicly.
 
 Commit the files to `main`; the updated Posters page will appear after a successful website deployment.

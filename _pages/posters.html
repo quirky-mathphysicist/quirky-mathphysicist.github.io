@@ -16,8 +16,9 @@ nav_order: 4.5
 {% assign poster_files = site.static_files | where_exp: "file", "file.extname == '.pdf' and file.path contains '/assets/pdf/posters/'" | sort: "path" %}
 {% if poster_files.size > 0 %}
   {% for file in poster_files %}
-    {% assign poster = site.data.posters.entries[file.name] %}
-    {% assign fallback_title = file.name | remove_first: '.pdf' | replace: '_', ' ' | replace: '-', ' ' %}
+    {% assign poster_filename = file.path | split: '/' | last | url_decode %}
+    {% assign poster = site.data.posters | where: 'filename', poster_filename | first %}
+    {% assign fallback_title = poster_filename | remove_first: '.pdf' | replace: '_', ' ' | replace: '-', ' ' %}
     {% assign poster_title = poster.title | default: fallback_title %}
     <section class="academic-content-section">
       <article>
