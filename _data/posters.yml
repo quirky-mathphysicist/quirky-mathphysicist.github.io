@@ -1,4 +1,33 @@
 # Poster metadata, keyed by exact PDF filename.
-# To add a description, replace the empty entries map with the structure
-# shown in assets/pdf/posters/README.md.
-entries: {}
+entries:
+  "PHYS POST negative mass.pdf":
+    title: "Can Mass Be Negative?"
+    authors: "Manab Mukherjee"
+    venue: "Department of Physics, Osmania University, Hyderabad"
+    description: >-
+      An exploratory physics poster prepared during my time at Osmania University,
+      reviewing the concept of negative mass from classical mechanics, general
+      relativity and quantum physics. It discusses the distinction between inertial
+      and gravitational mass, the hypothetical runaway motion of positive- and
+      negative-mass pairs, and reported experiments involving negative effective mass
+      in spin-orbit-coupled Bose–Einstein condensates and semiconductor optical
+      microcavities. The poster is a literature-based presentation: these experiments
+      concern effective-mass behaviour in engineered systems, rather than evidence
+      for matter with negative rest mass or gravitational mass.
+  "XRD-OU-Workshop.pdf":
+    title: "Materials Characterisation: X-Ray Diffraction (XRD)"
+    authors: "Soma Navya, N. Anitha, Ammati Rajesh and Manab Mukherjee"
+    event: "Materials Characterisation Workshop"
+    venue: "Department of Physics, University College of Science, Osmania University, Hyderabad"
+    description: >-
+      A collaborative workshop report on X-ray diffraction as a technique for
+      determining crystalline structure and characterising materials. The report
+      covers Bragg diffraction, selection and extinction rules, interplanar
+      spacings and the powder diffraction method. It includes a worked analysis
+      of diffraction data for the sample labelled BT2, using measured peak
+      positions, intensities, full widths at half maximum and d-spacings,
+      alongside cubic lattice indexing and comparison with reference diffraction
+      data. It also discusses instrumental and material contributions to peak
+      broadening, including crystallite size and microstrain. The report documents
+      practical training in experimental materials characterisation and diffraction
+      data interpretation.
